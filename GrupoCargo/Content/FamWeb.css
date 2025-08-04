@@ -1,0 +1,333 @@
+﻿/**************************************************************************************************
+
+ FamWeb.css  v. 1.0
+
+ Copyright (c) 2016 Iconoi Ltda
+
+
+Nombre: Fam Web
+Objetivo: Contener todos los estilos en cascada para la aplicación web.
+
+Creación: Andres Silva (afsp) 31 Mayo 2016
+Modificaciones:Andres Silva (afsp) 31 Mayo 2016
+
+***************************************************************************************************/
+/*Pagina principal - Default.aspx*/
+.col1,
+.col2,
+.col3 {
+     margin: 0;
+     padding: 0 5px 0 0;
+     width: 110px;
+     line-height: 14px;
+     float: left;
+}
+.default
+{
+	margin-left:250px;
+	margin-right:auto;
+	margin-top:200px;
+	margin-bottom:auto;
+	height:270px;
+    width:900px; 
+    border-radius:5px;
+}
+
+.div_Titulos
+{
+	height:20px;
+	width:99%;
+	background-image:-webkit-linear-gradient(bottom,#2a1570,#2a1570);
+    background-image: -moz-linear-gradient(bottom,#2a1570,#2a1570);
+    background-image: -o-linear-gradient(bottom,#2a1570,#2a1570);   
+    background-image: linear-gradient(to top,#2a1570,#2a1570);
+	border-radius:5px;
+	margin:2px;
+	text-align:center;
+	border-radius:5px;
+    font-weight: bold;
+	font-size:medium;
+    font-family: Verdana;
+    /*font-size: 12pt;*/
+    color: #fff;
+
+}
+
+.minititulos
+{
+	background: #e6e6e6;
+	height: 20px;
+	width: 100%;
+	border-top-left-radius:5px !Important;
+	border-top-right-radius:5px !Important;
+	text-align: center;
+	font-family: Arial, Verdana !Important;
+	font-weight:bold !Important;
+	color: #000
+}
+
+.bordeado
+{
+	float: left;
+	width: 1100px;
+	height: auto;
+	border: solid 2px #9C9C9C;
+	border-radius: 5px
+}
+
+
+.boton{
+    background:#d12227; 
+    background-image: -webkit-linear-gradient(top,#d12227,#d12227);
+    background-image: -moz-linear-gradient(top,#d12227,#d12227);
+    background-image: -o-linear-gradient(top,#d12227,#d12227);  
+    background-image: linear-gradient(to bottom,#d12227,#d12227);   
+    border: 1px solid #f26569;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -o-border-radius: 5px;  
+    border-radius: 5px;
+    -moz-box-shadow: 0 1px 1px #f26569 inset;
+    -webkit-box-shadow: 0 1px 1px #f26569 inset;
+    -o-box-shadow: 0 1px 1px #f26569 inset; 
+    box-shadow: 0 1px 1px #f26569 inset;
+    padding: .3em 1em;
+    color: #ffffff;
+    font-family:Verdana;
+    font-weight:bold !Important;
+    text-decoration:none;
+}
+
+.boton:hover {
+    background:#d12227;
+    background-image: -webkit-linear-gradient(bottom,#d12227,#d12227);
+    background-image: -moz-linear-gradient(bottom,#d12227,#d12227);
+    background-image: -o-linear-gradient(bottom,#d12227,#d12227);   
+    background-image: linear-gradient(to top,#d12227,#d12227);
+    cursor: pointer;
+	color:#ffffff
+}
+
+.botonGrilla{
+   background:#2a83bf; 
+    background-image: -webkit-linear-gradient(top,#417D9A,#417D9A);
+    background-image: -moz-linear-gradient(top,#417D9A,#417D9A);
+    background-image: -o-linear-gradient(top,#417D9A,#417D9A);  
+    background-image: linear-gradient(to bottom,#417D9A,#417D9A);   
+    border: 1px solid #417D9A;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -o-border-radius: 5px;  
+    border-radius: 5px;
+    -moz-box-shadow: 0 1px 1px #417D9A inset;
+    -webkit-box-shadow: 0 1px 1px #417D9A inset;
+    -o-box-shadow: 0 1px 1px #417D9A inset; 
+    box-shadow: 0 1px 1px #417D9A inset;
+    padding: .3em 1em;
+    color: #fff !Important;
+    font-family:Verdana;
+    font-weight:bold;
+    text-decoration:none; 
+}
+.botonGrilla:hover {
+    background:#ccc;
+    background-image: -webkit-linear-gradient(bottom,#1BB3FC,#1BB3FC);
+    background-image: -moz-linear-gradient(bottom,#1BB3FC,#1BB3FC);
+    background-image: -o-linear-gradient(bottom,#1BB3FC,#1BB3FC);   
+    background-image: linear-gradient(to top,#1BB3FC,#1BB3FC);
+    cursor: pointer;
+	color:#ffffff
+}
+
+.otrosmenu{
+    background:#2a1570;
+    /*background-image:-webkit-linear-gradient(bottom,#008ED1,#2B1870);
+    background-image: -moz-linear-gradient(bottom,#008ED1,#2B1870);
+    background-image: -o-linear-gradient(bottom,#008ED1,#2B1870);   
+    background-image: linear-gradient(to top,#008ED1,#2B1870);*/
+    font-family:Verdana;
+	color:white
+
+}
+
+.separador
+{
+	padding:10px;
+}
+
+.leyenda
+{
+	font: bold 14px Arial, Verdana !Important; 
+	color:#ee1d23;
+}
+
+.lblResaltar
+{
+	font: bold 14px Arial, Verdana; 
+	color:red;
+}
+
+.div_Titulos2
+{
+	height:20px;
+	width:99%;
+	/*background-image:-webkit-linear-gradient(bottom,#75aff5,#293955);
+    background-image: -moz-linear-gradient(bottom,#75aff5,#293955);
+    background-image: -o-linear-gradient(bottom,#75aff5,#293955);   
+    background-image: linear-gradient(to top,#75aff5,#293955);*/
+	border-radius:5px;
+	margin:2px;
+	text-align:center;
+	border-radius:5px;
+    font-weight: bold;
+    font-family: Verdana;
+    font-size: 12pt;
+    color: #000;
+}
+
+
+#spinner div {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #ccc;
+    background: #fff;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+    text-align: center;
+    line-height: 100px;
+    font-size: 100px;
+  }
+
+  #spinner .face1 { -webkit-transform: translateZ(60px);}
+  #spinner .face2 { -webkit-transform: rotateY(90deg) translateZ(60px);}
+  #spinner .face3 { -webkit-transform: rotateY(90deg) rotateX(90deg) translateZ(60px);}
+  #spinner .face4 { -webkit-transform: rotateY(180deg) rotateZ(90deg) translateZ(60px);}
+  #spinner .face5 { -webkit-transform: rotateY(-90deg) rotateZ(90deg) translateZ(60px);}
+  #spinner .face6 { -webkit-transform: rotateX(-90deg) translateZ(60px);}
+
+@-webkit-keyframes spincube {
+    from,to  {                                                    }
+    16%      { -webkit-transform: rotateY(-90deg);                }
+    33%      { -webkit-transform: rotateY(-90deg) rotateZ(90deg); }
+    50%      { -webkit-transform: rotateY(180deg) rotateZ(90deg); }
+    66%      { -webkit-transform: rotateY(90deg) rotateX(90deg);  }
+    83%      { -webkit-transform: rotateX(90deg);                 }
+}
+
+  #spinner {
+    -webkit-animation-name: spincube;
+    -webkit-animation-timing-function: ease-in-out;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-duration: 20s;
+    -webkit-transform-style: preserve-3d;
+    -webkit-transform-origin: 60px 60px 0;
+}
+
+.lbltexto
+{
+	text-align:center !Important;
+	font: 12px verdana !Important;
+}
+
+.lbltextoAlinIzq
+{
+	text-align:left !Important;
+	font: 12px verdana !Important;
+}
+
+
+.CentrarDivContenedor
+{
+	width: auto !Important; 
+	height: auto !Important; 
+	/*border: solid 2px #5076FF; */
+	border-radius: 5px; 
+	clear: both !Important; 
+	margin: auto !Important
+}
+
+.CentrarBotonesContenedores
+{
+	clear: both !Important; 
+	margin: auto !Important; 
+	padding-top: 15px
+}
+
+#double-scroll{
+  width: 400px;
+}
+
+.columna1,
+.columna2,
+.columna3 {
+     margin: 0;
+     padding: 0 5px 0 0;
+     width: 110px;
+     line-height: 14px;
+     float: left;
+}
+
+.columna4,
+.columna5,
+.columna6 {
+     margin: 0;
+     padding: 0 5px 0 0;
+     width: 100px;
+     line-height: 10px;
+     float: left;
+}
+
+.menuPrincipal
+{
+	text-transform: uppercase !Important;
+	font-family:Arial, Verdana !Important;
+	height: 34px !Important;
+	max-height:35px !Important;
+}
+
+.texto_obligatorio
+{
+	border-radius:5px !Important;
+    border:1px solid !Important;
+}
+
+.EstadoPendiente
+{
+	color:#ff6a00;
+    font-weight:bolder;
+}
+
+.EstadoAtrasado
+{
+	color:#f00;
+    font-weight:bolder;
+}
+
+.EstadoEjecutado
+{
+	color:#92d050;
+    font-weight:bolder;
+}
+
+.PrincipalEnConstruccion
+{
+	background:grey !Important;
+	height:100% !Important;
+	width:100% !Important;
+
+}
+
+.inputSoloNumeros
+{
+	border-radius:5px !Important;
+    width:235px !Important;
+}
+
+.imagenGrilla
+{
+	display: block;
+    max-width:20px;
+    max-height:20px;
+    width: auto;
+    height: auto;
+}

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fe:Invoice xmlns:fe="http://www.dian.gov.co/contratos/facturaelectronica/v1" xmlns:tns="http://www.dian.gov.co/contratos/facturaelectronica/v1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:clm54217="urn:un:unece:uncefact:codelist:specification:54217:2001" xmlns:clm66411="urn:un:unece:uncefact:codelist:specification:66411:2001" xmlns:clmIANAMIMEMediaType="urn:un:unece:uncefact:codelist:specification:IANAMIMEMediaType:2003" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:sts="http://www.dian.gov.co/contratos/facturaelectronica/v1/Structures" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="
+http://www.dian.gov.co/contratos/facturaelectronica/v1 http://000-24204z9.dian.loc:18016/micrositios/fac_electronica/documentos/XSD/r1/DIAN_UBL.xsd 
+">
+	<!--urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2 http://www.dian.gov.co/micrositios/fac_electronica/documentos/common/UnqualifiedDataTypeSchemaModule-2.0.xsd urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2 http://www.dian.gov.co/micrositios/fac_electronica/documentos/common/UBL-QualifiedDatatypes-2.0.xsd
+xsi:schemaLocation="http://www.dian.gov.co/contratos/facturaelectronica/v1 http://www.dian.gov.co/micrositios/fac_electronica/documentos/XSD/r0/DIAN_UBL.xsd"-->
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<customerExtension4Export>
+					<fe:InvoiceLine>
+						<cbc:ID>1</cbc:ID>
+						<cbc:LineExtensionAmount currencyID="USD">340.00</cbc:LineExtensionAmount>
+						<cbc:PriceAmount currencyID="USD">0.34</cbc:PriceAmount>
+					</fe:InvoiceLine>
+					<fe:InvoiceLine>
+						<cbc:ID>2</cbc:ID>
+						<cbc:LineExtensionAmount currencyID="USD">3400.00</cbc:LineExtensionAmount>
+						<cbc:PriceAmount currencyID="USD">3.40</cbc:PriceAmount>
+					</fe:InvoiceLine>
+					<fe:LegalMonetaryTotal>
+						<cbc:LineExtensionAmount currencyID="USD">3740.00</cbc:LineExtensionAmount>
+						<cbc:TaxExclusiveAmount currencyID="USD">0.00</cbc:TaxExclusiveAmount>
+						<cbc:PayableAmount currencyID="USD">3740.00</cbc:PayableAmount>
+					</fe:LegalMonetaryTotal>
+				</customerExtension4Export>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<sts:DianExtensions>
+					<sts:InvoiceControl>
+						<sts:InvoiceAuthorization>18762000002960</sts:InvoiceAuthorization>
+						<sts:AuthorizationPeriod>
+							<cbc:StartDate>2016-04-26</cbc:StartDate>
+							<cbc:EndDate>2026-04-26</cbc:EndDate>
+						</sts:AuthorizationPeriod>
+						<sts:AuthorizedInvoices>
+							<sts:Prefix>NHPX</sts:Prefix>
+							<sts:From>1</sts:From>
+							<sts:To>300</sts:To>
+						</sts:AuthorizedInvoices>
+					</sts:InvoiceControl>
+					<sts:InvoiceSource>
+						<cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.0">CO</cbc:IdentificationCode>
+					</sts:InvoiceSource>
+					<sts:SoftwareProvider>
+						<sts:ProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)"/>
+						<sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)"/>
+					</sts:SoftwareProvider>
+					<sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)"/>
+				</sts:DianExtensions>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>UBL 2.0</cbc:UBLVersionID>
+	<cbc:CustomizationID/>
+	<cbc:ProfileID>DIAN 1.0</cbc:ProfileID>
+	<cbc:ID>NHPX3</cbc:ID>
+	<cbc:UUID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)">&#8212;&#8230;</cbc:UUID>
+	<cbc:IssueDate>2016-06-01</cbc:IssueDate>
+	<cbc:IssueTime>00:00:00</cbc:IssueTime>
+	<cbc:InvoiceTypeCode listAgencyID="195" listAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)" listSchemeURI="http://www.dian.gov.co/contratos/facturaelectronica/v1/InvoiceType" name="factura de exportación">2</cbc:InvoiceTypeCode>
+	<cbc:Note>Set de pruebas =  fos0002_900373126_8f058_R18762000002959-NHPL-A_cufeNHPL3050_0A_900373126  2016-06-01&#13;
+NumFac: NHPX3&#13;
+FecFac: 20160601000000&#13;
+ValFac: 11000000.00&#13;
+CodImp1: 01&#13;
+ValImp1: 0.00&#13;
+CodImp2: 02&#13;
+ValImp2: 0.00&#13;
+CodImp3: 03&#13;
+ValImp3: 0.00&#13;
+ValImp: 0.00&#13;
+NitOFE: 900373126&#13;
+TipAdq: 42&#13;
+NumAdq: ABC-999999&#13;
+String: NHPX32016060100000011000000.00010.00020.00030.000.0090037312642ABC-999999&#8230;
+</cbc:Note>
+	<cbc:Note>&#182;Observe el valor del atributo xPath: /fe:Invoice/@xsi:schemaLocation; será útil si su procesador .XSD tiene acceso a Internet.</cbc:Note>
+	<cbc:Note>&#182;Deben incluirse todos los atributos del elemento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/cac:PartyIdentification/cbc:ID, i.e: @schemeAgencyID="195", @schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)", @schemeID="31", @schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf"; el @schemeID="31" corresponde con el atributo xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de venta" </cbc:Note>
+	<cbc:Note>&#182;Deben incluirse todos los atributos del elemento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/cac:PartyIdentification/cbc:ID, i.e: @schemeAgencyID="195", @schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)", @schemeID="42", @schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf"; el @schemeID="42" corresponde con el atributo xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de exportación" </cbc:Note>
+	<cbc:Note>&#182;El xPath: /fe:Invoice/fe:AccountingCustomerParty/cbc:AdditionalAccountID="1", i.e. ./cbc:AdditionalAccountID/@schemeName="customer: enterprise" || "comprador: una persona jurídica"</cbc:Note>
+	<cbc:Note>&#8212;El fragmento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/cac:PartyIdentification/cbc:ID (identificación) es obligatorio.</cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el valor de ./cac:PartyIdentification/cbc:ID está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de venta" no cumplirá el Art. 617.c del ET </cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el valor de ./cac:PartyIdentification/cbc:ID está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de exportación" no cumplirá el Art. 617.c del ET  y no cumplirá lo reglamentado para la Comunidad Andina de Naciones mediante la Resolución 1684 de 2014</cbc:Note>
+	<cbc:Note>&#8212;El fragmento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/fe:PhysicalLocation/fe:Address (dirección postal) es obligatorio.</cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el valor de ./fe:PhysicalLocation/fe:Address está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de venta" no cumplirá el Art. 617.c del ET </cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el valor de ./fe:PhysicalLocation/fe:Address está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de exportación" no cumplirá lo reglamentado para la Comunidad Andina de Naciones mediante la Resolución 1684 de 2014 ni cumplirá el Art. 617.c del ET</cbc:Note>
+	<cbc:Note>&#8212;&#8212;Puede usar el elemento xPath: /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PhysicalLocation/fe:Address/cbc:CitySubdivisionName (nombre de una subdivisión de una ciudad) )para incluir el nombre de un barrio o de zona de una ciudad; tome los valores de la reglamentación municipal respectiva; tome los valores de las referencias del URL http://www.4-72.com.co. &#8212;mejorará la claridad si incluye @languageID="es-CO"</cbc:Note>
+	<cbc:Note>&#8212;&#8212;Puede usar el elemento xPath: /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PhysicalLocation/fe:Address/cbc:PostalZone (zona postal) )para inlcuir la codificación de la zona postal; uso corportivo || reglamentación municipal || referencia http://www.4-72.com.co. &#8212;mejorará la claridad si incluye @languageID="es-CO"</cbc:Note>
+	<cbc:Note>&#8212;El fragmento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/fe:PartyTaxScheme/cbc:TaxLevelCode (tipo de persona y nivel tributario) es obligatorio; cardinalidad [1..*]</cbc:Note>
+	<cbc:Note>&#8212;&#8212; incluya la rEwQtidad de elementos que correspondan cuando xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de venta"</cbc:Note>
+	<cbc:Note>&#8212;&#8212; incluya un elemento vacío cuando xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de exportación"</cbc:Note>
+	<cbc:Note>&#8212;El fragmento xPath: /fe:Invoice/fe:AccountingCustomerParty/fe:Party/fe:PartyLegalEntity/cbc:RegistrationName es obligatorio</cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el elemento ./fe:PartyLegalEntity/cbc:RegistrationName está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de venta" no cumplirá el Art. 617.b del ET </cbc:Note>
+	<cbc:Note>&#8212;&#8212;Si el valor de ./fe:PhysicalLocation/fe:Address está vacío y xPath: /fe:Invoice/cbc:InvoiceTypeCode/@name="factura de exportación" no cumplirá lo reglamentado para la Comunidad Andina de Naciones mediante la Resolución 1684 de 2014 ni cumplirá el Art. 617.b del ET</cbc:Note>
+	<cbc:DocumentCurrencyCode>COP</cbc:DocumentCurrencyCode>
+	<fe:AccountingSupplierParty>
+		<cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+		<fe:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)" schemeID="31" schemeName="identificación sin DV del mandatario; identificación de quien obtuvo el código de activación registrado en el xPath /fe:Invoice/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/sts:DianExtensions/sts:SoftwareProvider/sts:SoftwareID" schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf 'Tipos de documentos de identidad'">900373125</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>nombre establecimiento del punto de venta || nombre mercantil del punto de venta || nombre del establecimiento de comercio y en su defecto nombre del comerciante según los Arts. 10 y 20 del Código de Comercio
+					<!--Revise fragmento
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[5]/cbc:TaxLevelCode/@listName-->
+					<!--&#13;Casilla 162 del RUT-->
+				</cbc:Name>
+			</cac:PartyName>
+			<fe:PhysicalLocation>
+				<cbc:ID schemeDataURI="http://www.rues.org.co/RUES_Web/" schemeName="matrícula mercantil">matrícula mercantil 
+				<!--&#13;Casilla 160 del RUT-->
+				</cbc:ID>
+				<cbc:Description>ubicación del punto de venta || localización || guía para llegar</cbc:Description>
+				<fe:Address>
+					<cbc:Department>Departamento de Colombia</cbc:Department>
+					<cbc:CitySubdivisionName>Barrio || Localidad</cbc:CitySubdivisionName>
+					<cbc:CityName>Ciudad || Municipio</cbc:CityName>
+					<cac:AddressLine>
+						<cbc:Line>Dirección</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode listID="ISO 3166-1">CO</cbc:IdentificationCode>
+						<cbc:Name/>
+					</cac:Country>
+				</fe:Address>
+			</fe:PhysicalLocation>
+			<fe:PartyTaxScheme>
+				<!--Fragmentos de información Tributaria, Aduanera y Cambiaria, i.e. TAC; DIAN y organismos tributarios departamentales, regionales y municipales-->
+				<!--para facilitar operaciones de reconocimiento de créditos / débitos fiscales, incluya un fragmento con 
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1]/cbc:RegistrationName
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1]/cbc:CompanyID
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1]/cbc:TaxLevelCode
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1]/cac:RegistrationAddress
+					&#13;/fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1]/cac:TaxScheme
+				-->
+				<!-- El fragmento /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1..n]/cbc:TaxLevelCode se repetirá tantas veces ("n") como la cantidad de valores registrados en el RUT. - Observe la conformación de otros fragmentos más adelante. -->
+				<!-- vea el archivo Invoice__AdditionalAccountID.lst.html -->
+				<cbc:RegistrationName>nombre del vendedor / mandatario / contribuyente en el RUT / nombre del comerciante según los Arts. 10 y 20 del Código de Comercio
+					<!-- -->
+				</cbc:RegistrationName>
+				<cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Direccion de Impuestos y Aduanas Nacionales)" schemeID="31" schemeName="NIT con DV del vendedor " schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" schemeVersionID="'Tipos de documentos de identidad'">900373125-9
+					<!--número del NIT con DV-->
+					<!--casillas 5 y 6 del RUT-->
+					<!--útil para trámites de créditos fiscales-->
+				</cbc:CompanyID>
+				<cbc:TaxLevelCode listName="TIPOS OBLIGACIONES-RESPONSABILIDADES:2016" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="O-11: Ventas régimen común">O-11
+					<!-- Valores de la casilla 53 del RUT-->
+					<!-- Valores de la casilla 54 del RUT -->
+					<!-- El fragmento /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1..n]/cbc:TaxLevelCode se repetirá tantas veces ("n") como la cantidad de valores registrados en el RUT. - Observe la conformación de otros fragmentos más adelante. -->
+					<!-- vea el archivo Invoice__AdditionalAccountID.lst.html -->
+				</cbc:TaxLevelCode>
+				<cac:RegistrationAddress>
+					<cbc:CitySubdivisionName>barrio del comerciante</cbc:CitySubdivisionName>
+					<cbc:CityName>ciudad del comerciante. Casilla 40 del RUT</cbc:CityName>
+					<cbc:PostalZone>zona postal del comerciante</cbc:PostalZone>
+					<cbc:CountrySubentity>departamento del comerciante. Casilla 39 del RUT</cbc:CountrySubentity>
+					<cac:AddressLine>
+						<cbc:Line>dirección del comerciante. Casilla 41 del RUT</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode listID="ISO 3166-1">CO</cbc:IdentificationCode>
+						<cbc:Name/>
+						<!--País. Casilla 38 del RUT-->
+					</cac:Country>
+				</cac:RegistrationAddress>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyTaxScheme>
+				<!-- /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[2]/cbc:TaxLevelCode -->
+				<!-- El fragmento /fe:Invoice/fe:AccountingSupplierParty/fe:Party/fe:PartyTaxScheme[1..n]/cbc:TaxLevelCode se repetirá tantas veces ("n") como la cantidad de valores registrados en el RUT. - Observe la conformación de otros fragmentos más adelante. -->
+				<!-- vea el archivo Invoice__AdditionalAccountID.lst.html -->
+				<cbc:TaxLevelCode listName="TIPOS PERSONA:2016" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="Persona Jurídica">1</cbc:TaxLevelCode>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode listName="TIPOS OBLIGACIONES-RESPONSABILIDADES:2016" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="Gran contribuyente">O-13</cbc:TaxLevelCode>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode listName="TIPOS OBLIGACIONES-RESPONSABILIDADES:2016" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="Facturación Electrónica Voluntaria Modelo 2242">O-38</cbc:TaxLevelCode>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode listName="TIPOS ESTABLECIMIENTO:2016" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="Punto de venta">17</cbc:TaxLevelCode>
+				<!--Casilla 160 del RUT-->
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyLegalEntity>
+				<!--Información de la Cámara de Comercio-->
+				<!--si el elemento /fe:Invoice/fe:AccountingSupplierParty/cbc:AdditionalAccountID = 1 entonces este fragmento es obligatorio-->
+				<cbc:RegistrationName>nombre del comerciante en la Cámara de Comercio o equivalente</cbc:RegistrationName>
+				<cbc:CompanyID schemeDataURI="http://www.rues.org.co/RUES_Web/" schemeName="matrícula mercantil">número matrícula mercantil de la empresa</cbc:CompanyID>
+				<cac:RegistrationAddress>
+					<cbc:CitySubdivisionName>barrio del comerciante en Cámara de Comercio</cbc:CitySubdivisionName>
+					<cbc:CityName>ciudad del comerciante en Cámara de Comercio</cbc:CityName>
+					<cbc:PostalZone>zona postal del comerciante en Cámara de Comercio</cbc:PostalZone>
+					<cbc:CountrySubentity>departamento del comerciante en Cámara de Comercio</cbc:CountrySubentity>
+					<cac:AddressLine>
+						<cbc:Line>dirección del comerciante en Cámara de Comercio</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode listID="ISO 3166-1">CO</cbc:IdentificationCode>
+						<cbc:Name/>
+						<!--en Cámara de Comercio-->
+					</cac:Country>
+				</cac:RegistrationAddress>
+			</fe:PartyLegalEntity>
+		</fe:Party>
+	</fe:AccountingSupplierParty>
+	<fe:AccountingCustomerParty>
+		<cbc:AdditionalAccountID schemeName="tipos de organización jurídica; comprador: una persona jurídica. Solo use el valor '1'" schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf">1</cbc:AdditionalAccountID>
+		<fe:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeAgencyName="USA's IRS" schemeID="42" schemeName="tipos de documentos de identidad; 42: documento de identidad extranjero; TIN: taxpayer identification number">ABC-999999</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyIdentification>
+				<cbc:ID schemeAgencyName="USA's IRS" schemeID="42" schemeName="tipos de documentos de identidad; 42: documento de identidad extranjero; TIN: taxpayer identification number">ABC-888888</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>ACME LLC.</cbc:Name>
+			</cac:PartyName>
+			<cac:PartyName>
+				<cbc:Name>ACME Int'l.</cbc:Name>
+			</cac:PartyName>
+			<fe:PhysicalLocation>
+				<!--<cbc:ID>ABC-888888</cbc:ID>-->
+				<cbc:ID schemeAgencyName="USA's IRS" schemeID="42" schemeName="tipos de documentos de identidad; 42: documento de identidad extranjero; TIN: taxpayer identification number">ABC-888888</cbc:ID>
+				<fe:Address>
+					<cbc:StreetName>Sunset St.</cbc:StreetName>
+					<cbc:CitySubdivisionName>Sea Hidden</cbc:CitySubdivisionName>
+					<cbc:CityName>Miami Dade</cbc:CityName>
+					<cbc:CountrySubentity>Florida</cbc:CountrySubentity>
+					<cac:AddressLine>
+						<cbc:Line>77 Sunset St.</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode listID="ISO 3166-1"/>
+						<cbc:Name>United States</cbc:Name>
+					</cac:Country>
+				</fe:Address>
+			</fe:PhysicalLocation>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode/>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyLegalEntity>
+				<cbc:RegistrationName>ACME International Investor</cbc:RegistrationName>
+				<cbc:CompanyID schemeName="TIN">ABC-999999</cbc:CompanyID>
+			</fe:PartyLegalEntity>
+			<fe:PartyLegalEntity>
+				<cbc:RegistrationName>ACME Canada Investor</cbc:RegistrationName>
+				<cbc:CompanyID schemeName="TIN">ABC-888888</cbc:CompanyID>
+			</fe:PartyLegalEntity>
+		</fe:Party>
+	</fe:AccountingCustomerParty>
+	<cac:PaymentExchangeRate>
+		<cbc:SourceCurrencyCode listName="Tabla de monedas del Anexo-1, R-0019-2016">COP</cbc:SourceCurrencyCode>
+		<cbc:SourceCurrencyBaseRate>2900.00<!--valor mínimo negociado o pactado para el negocio-->
+		</cbc:SourceCurrencyBaseRate>
+		<cbc:TargetCurrencyCode listName="Tabla de monedas del Anexo-1, R-0019-2016">USD</cbc:TargetCurrencyCode>
+		<cbc:TargetCurrencyBaseRate>1</cbc:TargetCurrencyBaseRate>
+		<cbc:ExchangeMarketID schemeAgencyName="Banco de la República - Colombia" schemeName="TRM: tasa representativa del mercado - diaria" schemeURI="http://www.banrep.gov.co"/>
+		<cbc:CalculationRate>3000.00<!--tasa de cambio del día de emisión o expedición de la factura-->
+		</cbc:CalculationRate>
+		<cbc:MathematicOperatorCode name="división">/fe:Invoice/ext:UBLExtensions/ext:UBLExtension[1]/ext:ExtensionContent/tns:InvoiceLine/cbc:LineExtensionAmount:=
+																				(/fe:Invoice/fe:InvoiceLine[1]/cbc:LineExtensionAmount) 
+																				divididoPor (/fe:Invoice/cac:PaymentExchangeRate/cbc:CalculationRate)</cbc:MathematicOperatorCode>
+		<cbc:Date>1957-08-13</cbc:Date>
+		<cac:ForeignExchangeContract>
+			<!--contrato de cambio de divisas con empresa extranjera-->
+		</cac:ForeignExchangeContract>
+	</cac:PaymentExchangeRate>
+	<cac:PaymentAlternativeExchangeRate>
+		<!--contenido de este fragmento igual a /fe:Invoice/cac:PaymentExchangeRate-->
+		<!--utilizable como previsión ante dificultades para el cambio de divisas-->
+		<cbc:SourceCurrencyCode/>
+		<cbc:TargetCurrencyCode/>
+	</cac:PaymentAlternativeExchangeRate>
+	<fe:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="COP">11000000.00</cbc:LineExtensionAmount>
+		<cbc:TaxExclusiveAmount currencyID="COP">0.00</cbc:TaxExclusiveAmount>
+		<cbc:PayableAmount currencyID="COP">11000000.00</cbc:PayableAmount>
+	</fe:LegalMonetaryTotal>
+	<fe:InvoiceLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:InvoicedQuantity>1000</cbc:InvoicedQuantity>
+		<cbc:LineExtensionAmount currencyID="COP">1000000.00</cbc:LineExtensionAmount>
+		<fe:Item>
+			<cbc:Description languageID="es-CO">Línea-1 NHPX3 fos0002_900373126_8f058_R18762000002959-NHPL-A_cufe</cbc:Description>
+			<cbc:Description languageID="en-US">Line 1: NHPX3 fos0002_900373126_8f058_R18762000002959-NHPL-A_cufe</cbc:Description>
+			<cbc:AdditionalInformation languageID="en-US">Anotaciones y advertencias</cbc:AdditionalInformation>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="Partida arancelaria 6 dígitos; Customs Tariff" schemeURI="https://tao.wto.org/">01.01.01</cbc:ID>
+			</cac:AdditionalItemIdentification>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="INCOTERMS named place, port" schemeURI="http://www.iccwbo.org/products-and-services/trade-facilitation/incoterms-2010/">FOB MIA</cbc:ID>
+			</cac:AdditionalItemIdentification>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="EAN (International Article Number)" schemeURI="http://www.ean-search.org/">5 901234 123457 ></cbc:ID>
+			</cac:AdditionalItemIdentification>
+		</fe:Item>
+		<fe:Price>
+			<cbc:PriceAmount currencyID="COP">1000.00</cbc:PriceAmount>
+		</fe:Price>
+	</fe:InvoiceLine>
+	<fe:InvoiceLine>
+		<cbc:ID>2</cbc:ID>
+		<cbc:InvoicedQuantity>10000</cbc:InvoicedQuantity>
+		<cbc:LineExtensionAmount currencyID="COP">10000000.00</cbc:LineExtensionAmount>
+		<fe:Item>
+			<cbc:Description languageID="es-CO">Línea-2 NHPX3 fos0002_900373126_8f058_R18762000002959-NHPL-A_cufe</cbc:Description>
+			<cbc:Description languageID="en-US">Line 2: NHPX3 fos0002_900373126_8f058_R18762000002959-NHPL-A_cufe</cbc:Description>
+			<cbc:AdditionalInformation languageID="en-US">Anotaciones y advertencias</cbc:AdditionalInformation>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="Partida arancelaria 6 dígitos; Customs Tariff" schemeURI="https://tao.wto.org/">01.01.10</cbc:ID>
+			</cac:AdditionalItemIdentification>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="INCOTERMS named place, port" schemeURI="http://www.iccwbo.org/products-and-services/trade-facilitation/incoterms-2010/">FOB MIA</cbc:ID>
+			</cac:AdditionalItemIdentification>
+			<cac:AdditionalItemIdentification>
+				<cbc:ID schemeName="EAN (International Article Number)" schemeURI="http://www.ean-search.org/">5 901234 123458 ></cbc:ID>
+			</cac:AdditionalItemIdentification>
+		</fe:Item>
+		<fe:Price>
+			<cbc:PriceAmount currencyID="COP">10000</cbc:PriceAmount>
+		</fe:Price>
+	</fe:InvoiceLine>
+</fe:Invoice>

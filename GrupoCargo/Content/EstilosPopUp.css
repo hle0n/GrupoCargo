@@ -1,0 +1,26 @@
+﻿/*body {
+}*/
+
+#example .demo-container {
+    height: 340px;
+}
+.controlButtons, .controlButtons li
+{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.controlButtons li
+{
+    padding: 4px 8px;
+}
+.controlButtons button
+{
+    width: 154px;
+}
+ 
+.RadWindow .rwDialogContent h4, 
+.RadWindow .rwDialogContent h3 {
+    margin: 0;
+    padding: 0;
+}

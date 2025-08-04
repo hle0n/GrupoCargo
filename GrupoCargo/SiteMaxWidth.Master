@@ -1,0 +1,122 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="SiteMaxWidth.master.cs" Inherits="GrupoCargo.SiteMaxWidth" %>
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <%--    <meta name="viewport" content="width=device-width, initial-scale=1.0" />--%>
+    <title><%: Page.Title %> - CARGO</title>
+    <asp:PlaceHolder runat="server">
+        <%-- <%: Scripts.Render("~/bundles/modernizr") %>--%>
+    </asp:PlaceHolder>
+    <%--    <webopt:bundlereference runat="server" path="~/Content/css" />--%>
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <%--<script src="Scripts/Modulos/principal.js"></script>--%>
+    <asp:ContentPlaceHolder runat="server" ID="HeadContent" />
+
+        <style type="text/css">
+        .auto-style1 {
+            left: 0px;
+            top: 0px;
+        }
+        .auto-style2 {
+            position: fixed;
+            right: 0;
+            left: 0;
+            border-radius: 0;
+            top: 0;
+            z-index: 800;
+            border-left-width: 0;
+            border-right-width: 0;
+            border-top-width: 0;
+            border-bottom-width: 1px;
+        }
+    </style>
+</head>
+<body>
+    
+    <form runat="server">
+        <asp:HiddenField ID="HiddenField1" runat="server" Value="hola" />
+        <telerik:RadScriptManager runat="server" ID="RadScriptManager1" EnablePageMethods="true">
+            <Scripts>
+                <asp:ScriptReference Assembly="Telerik.Web.UI" Name="Telerik.Web.UI.Common.Core.js" />
+                <asp:ScriptReference Assembly="Telerik.Web.UI" Name="Telerik.Web.UI.Common.jQuery.js" />
+                <asp:ScriptReference Assembly="Telerik.Web.UI" Name="Telerik.Web.UI.Common.jQueryInclude.js" />
+            </Scripts>
+        </telerik:RadScriptManager>
+        <script type="text/javascript">
+            function CerrarSesion(parameter) {
+                __doPostBack('btnCerrarSesion', parameter)
+            }
+
+            //function CerrarSesion() {
+
+            //    window.location.href("Iniciar.aspx");
+
+            //    return false;
+            //}
+        </script>
+<%--        <section>
+            <nav id="navcabeza" runat="server" class="navbar navbar-inverse navbar-fixed-top">
+                <div class="container-fluid">
+                    <div class="navbar-header">
+                        <a class="glyphicon glyphicon-log-out" style="font-size: 15px; color: #FFFFFF; left: 10px" href="Default.aspx">
+                            <asp:Label ID="Lbltitulo" runat="server" Text="Label"></asp:Label></a>
+                    </div>
+                    <ul class="nav navbar-nav">
+                    </ul>
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="#"><span class="glyphicon glyphicon-user"></span>
+                            <asp:Label runat="server" ID="lblNUsuario" /></a></li>
+                        <li><asp:LinkButton  runat="server" PostBackUrl="~/Iniciar.aspx" ><span class="glyphicon glyphicon-log-out" ></span>Cerrar sesión</asp:LinkButton></li>                
+                    </ul>
+                </div>
+            </nav>
+        </section>--%>
+
+        <section>
+            <nav id="navcabeza" runat="server" class="navbar navbar-dark fixed-top bg-turquesa">
+                <div class="container-fluid">
+                    <!-- Título o enlace principal -->
+                    <a class="navbar-brand" href="Default.aspx">
+                        <asp:Label ID="Lbltitulo" runat="server" Text="Label"></asp:Label>
+                    </a>
+<%--                    <div style="margin-top: 3px;">
+                        <telerik:RadMenu ID="menu" runat="server" Orientation="Horizontal" Skin="Default" RenderMode="Lightweight" OnItemClick="menu_ItemClick" Width="80%">
+                            <Items>
+                            </Items>
+                        </telerik:RadMenu>
+                    </div>--%>
+                    <!-- Menú a la derecha -->
+                    <div class="d-flex align-items-center">
+                        <span class="text-white me-3">
+                            <i class="bi bi-person-fill"></i>
+                            <asp:Label runat="server" ID="lblNUsuario" />
+                        </span>
+                        <asp:LinkButton ID="LinkButton1" runat="server" CssClass="btn btn-outline-light btn-sm" PostBackUrl="~/Iniciar.aspx">
+                            <i class="bi bi-box-arrow-right"></i> Cerrar sesión
+                        </asp:LinkButton>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <div class="auto-style2" style="padding-top: 52px; padding-bottom: 15px;">
+            <telerik:RadMenu ID="menu" runat="server" Width="100%" Skin="Default">
+            </telerik:RadMenu>
+        </div>
+
+        <div   style="padding-top: 95px ; max-width:90% ; margin-left:5%">
+            <%--   <hr />--%>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+            <hr/>
+            <footer>
+                <%--<p>&copy; <%: DateTime.Now.Year %> - Fam Web</p>--%>
+            </footer>
+        </div>
+    </form>
+</body>
+</html>

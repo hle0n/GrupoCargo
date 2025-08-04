@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Ds_AereoTipado" targetNamespace="http://tempuri.org/Ds_AereoTipado.xsd" xmlns:mstns="http://tempuri.org/Ds_AereoTipado.xsd" xmlns="http://tempuri.org/Ds_AereoTipado.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Ds_AereoTipado" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Ds_AereoTipado" msprop:Generator_UserDSName="Ds_AereoTipado">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtAereo" msprop:Generator_TableClassName="DtAereoDataTable" msprop:Generator_TableVarName="tableDtAereo" msprop:Generator_TablePropName="DtAereo" msprop:Generator_RowDeletingName="DtAereoRowDeleting" msprop:Generator_RowChangingName="DtAereoRowChanging" msprop:Generator_RowEvHandlerName="DtAereoRowChangeEventHandler" msprop:Generator_RowDeletedName="DtAereoRowDeleted" msprop:Generator_UserTableName="DtAereo" msprop:Generator_RowChangedName="DtAereoRowChanged" msprop:Generator_RowEvArgName="DtAereoRowChangeEvent" msprop:Generator_RowClassName="DtAereoRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ORIGEN" msprop:Generator_ColumnVarNameInTable="columnORIGEN" msprop:Generator_ColumnPropNameInRow="ORIGEN" msprop:Generator_ColumnPropNameInTable="ORIGENColumn" msprop:Generator_UserColumnName="ORIGEN" type="xs:string" minOccurs="0" />
+              <xs:element name="DESTINO" msprop:Generator_ColumnVarNameInTable="columnDESTINO" msprop:Generator_ColumnPropNameInRow="DESTINO" msprop:Generator_ColumnPropNameInTable="DESTINOColumn" msprop:Generator_UserColumnName="DESTINO" type="xs:string" minOccurs="0" />
+              <xs:element name="MINIMA" msprop:Generator_ColumnVarNameInTable="columnMINIMA" msprop:Generator_ColumnPropNameInRow="MINIMA" msprop:Generator_ColumnPropNameInTable="MINIMAColumn" msprop:Generator_UserColumnName="MINIMA" type="xs:decimal" minOccurs="0" />
+              <xs:element name="KG45" msprop:Generator_ColumnVarNameInTable="columnKG45" msprop:Generator_ColumnPropNameInRow="KG45" msprop:Generator_ColumnPropNameInTable="KG45Column" msprop:Generator_UserColumnName="KG45" type="xs:decimal" minOccurs="0" />
+              <xs:element name="KG100" msprop:Generator_ColumnVarNameInTable="columnKG100" msprop:Generator_ColumnPropNameInRow="KG100" msprop:Generator_ColumnPropNameInTable="KG100Column" msprop:Generator_UserColumnName="KG100" type="xs:decimal" minOccurs="0" />
+              <xs:element name="KG300" msprop:Generator_ColumnVarNameInTable="columnKG300" msprop:Generator_ColumnPropNameInRow="KG300" msprop:Generator_ColumnPropNameInTable="KG300Column" msprop:Generator_UserColumnName="KG300" type="xs:decimal" minOccurs="0" />
+              <xs:element name="KG500" msprop:Generator_ColumnVarNameInTable="columnKG500" msprop:Generator_ColumnPropNameInRow="KG500" msprop:Generator_ColumnPropNameInTable="KG500Column" msprop:Generator_UserColumnName="KG500" type="xs:decimal" minOccurs="0" />
+              <xs:element name="KG1000" msprop:Generator_ColumnVarNameInTable="columnKG1000" msprop:Generator_ColumnPropNameInRow="KG1000" msprop:Generator_ColumnPropNameInTable="KG1000Column" msprop:Generator_UserColumnName="KG1000" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TRANSITO" msprop:Generator_ColumnVarNameInTable="columnTRANSITO" msprop:Generator_ColumnPropNameInRow="TRANSITO" msprop:Generator_ColumnPropNameInTable="TRANSITOColumn" msprop:Generator_UserColumnName="TRANSITO" type="xs:int" minOccurs="0" />
+              <xs:element name="FRECUENCIA" msprop:Generator_ColumnVarNameInTable="columnFRECUENCIA" msprop:Generator_ColumnPropNameInRow="FRECUENCIA" msprop:Generator_ColumnPropNameInTable="FRECUENCIAColumn" msprop:Generator_UserColumnName="FRECUENCIA" type="xs:string" minOccurs="0" />
+              <xs:element name="MONEDA" msprop:Generator_ColumnVarNameInTable="columnMONEDA" msprop:Generator_ColumnPropNameInRow="MONEDA" msprop:Generator_ColumnPropNameInTable="MONEDAColumn" msprop:Generator_UserColumnName="MONEDA" type="xs:string" minOccurs="0" />
+              <xs:element name="FECHA_VALI" msprop:Generator_ColumnVarNameInTable="columnFECHA_VALI" msprop:Generator_ColumnPropNameInRow="FECHA_VALI" msprop:Generator_ColumnPropNameInTable="FECHA_VALIColumn" msprop:Generator_UserColumnName="FECHA_VALI" type="xs:string" minOccurs="0" />
+              <xs:element name="OBSERVACIONES" msprop:Generator_ColumnVarNameInTable="columnOBSERVACIONES" msprop:Generator_ColumnPropNameInRow="OBSERVACIONES" msprop:Generator_ColumnPropNameInTable="OBSERVACIONESColumn" msprop:Generator_UserColumnName="OBSERVACIONES" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

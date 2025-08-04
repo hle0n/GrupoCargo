@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fe:CreditNote xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:clm54217="urn:un:unece:uncefact:codelist:specification:54217:2001" xmlns:clm66411="urn:un:unece:uncefact:codelist:specification:66411:2001" xmlns:clmIANAMIMEMediaType="urn:un:unece:uncefact:codelist:specification:IANAMIMEMediaType:2003" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:sts="http://www.dian.gov.co/contratos/facturaelectronica/v1/Structures" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.dian.gov.co/contratos/facturaelectronica/v1 http://www.dian.gov.co/micrositios/fac_electronica/documentos/XSD/r0/DIAN_UBL.xsd urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2 http://www.dian.gov.co/micrositios/fac_electronica/documentos/common/UnqualifiedDataTypeSchemaModule-2.0.xsd urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2 http://www.dian.gov.co/micrositios/fac_electronica/documentos/common/UBL-QualifiedDatatypes-2.0.xsd" xmlns:fe="http://www.dian.gov.co/contratos/facturaelectronica/v1">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<sts:DianExtensions>
+					<sts:InvoiceSource>
+						<cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.0">CO</cbc:IdentificationCode>
+					</sts:InvoiceSource>
+					<sts:SoftwareProvider>
+						<sts:ProviderID schemeAgencyID="195" schemeAgencyName="$!header.COS_AGENCIA_DIAN" schemeURI="http://www.unece.org/trade/untdid/d08a/tred/tred3055.htm" schemeName="NIT, RUT" schemeDataURI="www.dian.gov.co/contenidos/servicios/rut_preguntasfrecuentes.html">$!header.CAB_PROVEDOR_ID</sts:ProviderID>
+						<sts:SoftwareID schemeAgencyID="195" schemeAgencyName="$!header.COS_AGENCIA_DIAN" schemeURI="http://www.unece.org/trade/untdid/d08a/tred/tred3055.htm" schemeName="Código de Activación" schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Guia_del_usuario_Habilitacion_Adquirente.pdf">$!header.CAB_SOFTWARE_ID</sts:SoftwareID>
+					</sts:SoftwareProvider>
+					<sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="$!header.COS_AGENCIA_DIAN" schemeURI="http://www.unece.org/trade/untdid/d08a/tred/tred3055.htm" schemeName="Código de Seguridad del Software" schemeDataURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_003_Mecanismos_Sistema_Tecnico_de_Control.pdf">$!header.CAB_CODIGO_SEGURIDAD</sts:SoftwareSecurityCode>
+				</sts:DianExtensions>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+		<ext:UBLExtension>
+			<ext:ExtensionContent></ext:ExtensionContent>
+		</ext:UBLExtension>	
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>$!header.DOC_UBL_VERSION</cbc:UBLVersionID>
+	<cbc:CustomizationID/>
+	<cbc:ProfileID>$!header.DOC_DIAN_VERSION</cbc:ProfileID>
+	<cbc:ID>$!header.DOC_FACTURA</cbc:ID>
+	<cbc:IssueDate>$!header.DOC_FECHA</cbc:IssueDate>
+	<cbc:IssueTime>$!header.DOC_HORA</cbc:IssueTime>
+	<cbc:Note>$!header.DOC_NOTA</cbc:Note>
+	<cbc:DocumentCurrencyCode>$!header.DOC_MONEDA</cbc:DocumentCurrencyCode>
+	<cac:DiscrepancyResponse>
+		<cbc:ReferenceID/>
+		<cbc:ResponseCode listName="concepto de notas crédito" listSchemeURI="http://www.dian.gov.co/micrositios/fac_electronica/documentos/Anexo_Tecnico_001_Formatos_de_los_Documentos_XML_de_Facturacion_Electron.pdf" name="2:= anulación de la factura electrónica">$!header.cab_tiponota</cbc:ResponseCode>
+	</cac:DiscrepancyResponse>
+	<cac:BillingReference>
+		<cac:InvoiceDocumentReference>
+			<cbc:ID schemeName="número de la factura a anular">$!header.DOC_REF_FAC</cbc:ID>
+			<cbc:UUID schemeName="CUFE de la factura de venta || factura de exportación">$!header.DOC_CUFE</cbc:UUID>
+			<cbc:IssueDate>$!header.DOC_FEC_FAC</cbc:IssueDate>
+		</cac:InvoiceDocumentReference>
+	</cac:BillingReference>
+	<fe:AccountingSupplierParty>
+		<cbc:AdditionalAccountID>$!header.EMP_PERSONERIA</cbc:AdditionalAccountID>
+		<fe:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeAgencyID="195" schemeAgencyName="$!header.COS_AGENCIA_DIAN" schemeID="$!header.EMP_TIPO_NIT">$!header.EMP_NIT</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>$!header.EMP_NOMBRE</cbc:Name>
+			</cac:PartyName>
+			<fe:PhysicalLocation>
+				<fe:Address>
+					<cbc:Department>$!header.EMP_DEPARTAMENTO</cbc:Department>
+					<cbc:CitySubdivisionName>$!header.EMP_SECTOR</cbc:CitySubdivisionName>
+					<cbc:CityName>$!header.EMP_CIUDAD</cbc:CityName>
+					<cbc:PostalZone>$!header.EMP_ZONAPOSTAL</cbc:PostalZone>
+					<cac:AddressLine>
+						<cbc:Line>$!header.EMP_DIRECCION1</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode>$!header.EMP_CODIGO_PAIS</cbc:IdentificationCode>
+					</cac:Country>
+				</fe:Address>
+			</fe:PhysicalLocation>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode>$!header.EMP_CODIGO_REGIMEN</cbc:TaxLevelCode>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyLegalEntity>
+				<cbc:RegistrationName>$!header.EMP_JURIDICO_NOMBRE</cbc:RegistrationName>
+			</fe:PartyLegalEntity>
+			<fe:Person>
+				<cbc:FirstName>$!header.EMP_PRIMER_NOMBRE</cbc:FirstName>
+				<cbc:FamilyName>$!header.EMP_APELLIDOS</cbc:FamilyName>
+				<cbc:MiddleName>$!header.EMP_SEGUNDO_NOMBRE</cbc:MiddleName>
+			</fe:Person>
+		</fe:Party>
+	</fe:AccountingSupplierParty>
+	<fe:AccountingCustomerParty>
+		<cbc:AdditionalAccountID>$!header.CLI_PERSONERIA</cbc:AdditionalAccountID>
+		<fe:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeAgencyID="195" schemeAgencyName="$!header.COS_AGENCIA_DIAN" schemeID="$!header.CLI_TIPO_NIT">$!header.CLI_NIT</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>$!header.CLI_NOMBRE</cbc:Name>
+			</cac:PartyName>
+			<fe:PhysicalLocation>
+				<fe:Address>
+					<cbc:Department>$!header.CLI_DEPARTAMENTO</cbc:Department>
+					<cbc:CitySubdivisionName>$!header.CLI_SECTOR</cbc:CitySubdivisionName>
+					<cbc:CityName>$!header.CLI_CIUDAD</cbc:CityName>
+					<cac:AddressLine>
+						<cbc:Line>$!header.CLI_DIRECCION1</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode>$!header.CLI_CODIGO_PAIS</cbc:IdentificationCode>
+					</cac:Country>
+				</fe:Address>
+			</fe:PhysicalLocation>
+			<fe:PartyTaxScheme>
+				<cbc:TaxLevelCode>$!header.CLI_CODIGO_REGIMEN</cbc:TaxLevelCode>
+				<cac:TaxScheme/>
+			</fe:PartyTaxScheme>
+			<fe:PartyLegalEntity>
+				<cbc:RegistrationName>$!header.CLI_JURIDICO_NOMBRE</cbc:RegistrationName>
+			</fe:PartyLegalEntity>
+			<fe:Person>
+				<cbc:FirstName>$!header.CLI_PRIMER_NOMBRE</cbc:FirstName>
+				<cbc:FamilyName>$!header.CLI_APELLIDOS</cbc:FamilyName>
+				<cbc:MiddleName>$!header.CLI_SEGUNDO_NOMBRE</cbc:MiddleName>
+			</fe:Person>
+		</fe:Party>
+	</fe:AccountingCustomerParty>
+	<fe:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="$!header.FAC_MONEDA">$!header.FAC_SUBTOTAL</cbc:LineExtensionAmount>
+		<cbc:TaxExclusiveAmount currencyID="$!header.FAC_MONEDA">$!header.FAC_TOTIVA</cbc:TaxExclusiveAmount>
+		<cbc:PayableAmount currencyID="$!header.FAC_MONEDA">$!header.FAC_TOTGEN</cbc:PayableAmount>
+	</fe:LegalMonetaryTotal>
+
+ #foreach($detail in $details)  		
+	<cac:CreditNoteLine>
+		<cbc:ID>$!detail.DET_PRODUCTO</cbc:ID>
+		<cbc:UUID>$!detail.DOC_CUFE</cbc:UUID>
+		<cbc:CreditedQuantity>$!detail.DET_CANTIDAD</cbc:CreditedQuantity>
+		<cbc:LineExtensionAmount currencyID="$!header.FAC_MONEDA">$!detail.DET_PRECIO</cbc:LineExtensionAmount>
+		<cac:Item>
+			<cbc:Description>$!detail.DET_DESCRIPCION</cbc:Description>
+		</cac:Item>
+		 <cac:Price>
+			<cbc:PriceAmount currencyID="$!header.FAC_MONEDA">$!detail.DET_SUBTOTAL</cbc:PriceAmount>
+		</cac:Price>
+	</cac:CreditNoteLine>
+	#end
+</fe:CreditNote>

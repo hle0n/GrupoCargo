@@ -1,0 +1,607 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{41D90709-5B31-4EA4-AF80-59ACDE50A64B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ReportesCargo</RootNamespace>
+    <AssemblyName>ReportesCargo</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.Composition.Registration" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.Reporting.Data.Schema, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\GOL_AGP\FamWeb\FamWeb\bin\Telerik.Reporting.Data.Schema.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Reporting.JsonSerialization, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\GOL_AGP\FamWeb\FamWeb\bin\Telerik.Reporting.JsonSerialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Web.Design">
+      <HintPath>..\GrupoCargo\bin\Telerik.Web.Design.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.Device.Detection">
+      <HintPath>..\GrupoCargo\bin\Telerik.Web.Device.Detection.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.Spreadsheet">
+      <HintPath>..\GrupoCargo\bin\Telerik.Web.Spreadsheet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.UI">
+      <HintPath>..\GrupoCargo\bin\Telerik.Web.UI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.UI.Skins">
+      <HintPath>..\GrupoCargo\bin\Telerik.Web.UI.Skins.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Zip">
+      <HintPath>..\GrupoCargo\bin\Telerik.Windows.Zip.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Reporting, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.OpenXmlRendering, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.OpenXmlRendering.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.OpenXmlRendering.2.7.2, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.OpenXmlRendering.2.7.2.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Service, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Service.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.HttpClient, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.HttpClient.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.ServiceStack, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=null">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.ServiceStack.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.WebApi, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.WebApi.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.WebServiceDataSource, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.WebServiceDataSource.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.XpsRendering, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.XpsRendering.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Html5.WebForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Html5.WebForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Mvc, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Mvc.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Silverlight, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Silverlight.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.WebForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.WebForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.WinForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.WinForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Wpf, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Wpf.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Wpf.Themes, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Wpf.Themes.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BS_FACTURA_ULS.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BS_FACTURA_ULS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\Report1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\Report1.Designer.cs">
+      <DependentUpon>Report1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\Rep_ProgPagos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\Rep_ProgPagos.Designer.cs">
+      <DependentUpon>Rep_ProgPagos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\RpComrpobanteCheque.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\RpComrpobanteCheque.Designer.cs">
+      <DependentUpon>RpComrpobanteCheque.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\RpProgramPagos.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\RpProgramPagos.Designer.cs">
+      <DependentUpon>RpProgramPagos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\Rp_RecaudosXPeriodo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\Rp_RecaudosXPeriodo.Designer.cs">
+      <DependentUpon>Rp_RecaudosXPeriodo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModBanco\Rp_RecibosCaja.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModBanco\Rp_RecibosCaja.Designer.cs">
+      <DependentUpon>Rp_RecibosCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rep_AuxContab.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rep_AuxContab.Designer.cs">
+      <DependentUpon>Rep_AuxContab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rep_Aux_Contab.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rep_Aux_Contab.Designer.cs">
+      <DependentUpon>Rep_Aux_Contab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rep_BalanceGeneral.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rep_BalanceGeneral.Designer.cs">
+      <DependentUpon>Rep_BalanceGeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rep_Cuentas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rep_Cuentas.Designer.cs">
+      <DependentUpon>Rep_Cuentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rep_DctoContable.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rep_DctoContable.Designer.cs">
+      <DependentUpon>Rep_DctoContable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\Rp_AuditoriaMovimiento.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModContab\Rp_AuditoriaMovimiento.Designer.cs">
+      <DependentUpon>Rp_AuditoriaMovimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CarteraGeneral.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CarteraGeneral.Designer.cs">
+      <DependentUpon>Rp_CarteraGeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\Rp_ConsOblgXTercero.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXC\Rp_ConsOblgXTercero.Designer.cs">
+      <DependentUpon>Rp_ConsOblgXTercero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CXCConcepALL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CXCConcepALL.Designer.cs">
+      <DependentUpon>Rp_CXCConcepALL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CXCCtaLinea.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXC\Rp_CXCCtaLinea.Designer.cs">
+      <DependentUpon>Rp_CXCCtaLinea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\Rep_ObligCuentaLna.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXP\Rep_ObligCuentaLna.Designer.cs">
+      <DependentUpon>Rep_ObligCuentaLna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\Rp_MovimientoOblig.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXP\Rp_MovimientoOblig.Designer.cs">
+      <DependentUpon>Rp_MovimientoOblig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\Rp_OrdenCompra.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXP\Rp_OrdenCompra.Designer.cs">
+      <DependentUpon>Rp_OrdenCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\StickerClt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXP\StickerClt.Designer.cs">
+      <DependentUpon>StickerClt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\Stickercxp.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModCXP\Stickercxp.Designer.cs">
+      <DependentUpon>Stickercxp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\BS_FACTURA_ULS.Designer.cs" />
+    <Compile Include="ModFact\DummyReference.cs" />
+    <Compile Include="ModFact\Rep_FactOtrC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rep_FactOtrC.Designer.cs">
+      <DependentUpon>Rep_FactOtrC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Cotizacion.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Cotizacion.Designer.cs">
+      <DependentUpon>Rp_Cotizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura.Designer.cs">
+      <DependentUpon>Rp_Factura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura2.Designer.cs">
+      <DependentUpon>Rp_Factura2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura_org.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Factura_org.Designer.cs">
+      <DependentUpon>Rp_Factura_org.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_NotasFE.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_NotasFE.designer.cs">
+      <DependentUpon>Rp_NotasFE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Notas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Notas.designer.cs">
+      <DependentUpon>Rp_Notas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\Rp_Preliquidacion.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ModFact\Rp_Preliquidacion.Designer.cs">
+      <DependentUpon>Rp_Preliquidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Reportprueba.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportprueba.Designer.cs">
+      <DependentUpon>Reportprueba.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RptFileCab.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RptFileCab.Designer.cs">
+      <DependentUpon>RptFileCab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="ULSDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ULSDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ULSDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ULSDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ULSDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ULSDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ULSDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ULSDataSet7.xsd</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="BS_FACTURA_ULS.xsc">
+      <DependentUpon>BS_FACTURA_ULS.xsd</DependentUpon>
+    </None>
+    <None Include="BS_FACTURA_ULS.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BS_FACTURA_ULS.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BS_FACTURA_ULS.xss">
+      <DependentUpon>BS_FACTURA_ULS.xsd</DependentUpon>
+    </None>
+    <None Include="ModFact\BS_FACTURA_ULS.xsc">
+      <DependentUpon>BS_FACTURA_ULS.xsd</DependentUpon>
+    </None>
+    <None Include="ModFact\BS_FACTURA_ULS.xsd" />
+    <None Include="ModFact\BS_FACTURA_ULS.xss">
+      <DependentUpon>BS_FACTURA_ULS.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\GrupoCargo.Reportes.ModCXP.Rp_OrdenCompra.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModBanco.Report1.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModBanco.Rep_ProgPagos.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModBanco.RpComrpobanteCheque.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModBanco.RpProgramPagos.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModBanco.Rp_RecaudosXPeriodo.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModContab.Rp_AuditoriaMovimiento.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModCXP.Stickercxp.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModFact.Rp_Factura.datasource" />
+    <None Include="Properties\DataSources\ReportesCargo.ModFact.Rp_Preliquidacion.datasource" />
+    <None Include="Properties\DataSources\RptFileCab.datasource" />
+    <None Include="Properties\DataSources\RptStiker.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="ULSDataSet.xsc">
+      <DependentUpon>ULSDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ULSDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ULSDataSet.xss">
+      <DependentUpon>ULSDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet1.xsc">
+      <DependentUpon>ULSDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ULSDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ULSDataSet1.xss">
+      <DependentUpon>ULSDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet6.xsc">
+      <DependentUpon>ULSDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ULSDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ULSDataSet6.xss">
+      <DependentUpon>ULSDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet7.xsc">
+      <DependentUpon>ULSDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="ULSDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ULSDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ULSDataSet7.xss">
+      <DependentUpon>ULSDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ModBanco\Report1.resx">
+      <DependentUpon>Report1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModBanco\Rep_ProgPagos.resx">
+      <DependentUpon>Rep_ProgPagos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModBanco\RpComrpobanteCheque.resx">
+      <DependentUpon>RpComrpobanteCheque.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModBanco\RpProgramPagos.resx">
+      <DependentUpon>RpProgramPagos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModBanco\Rp_RecaudosXPeriodo.resx">
+      <DependentUpon>Rp_RecaudosXPeriodo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModBanco\Rp_RecibosCaja.resx">
+      <DependentUpon>Rp_RecibosCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rep_AuxContab.resx">
+      <DependentUpon>Rep_AuxContab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rep_AuxiliarCont.rdlc" />
+    <EmbeddedResource Include="ModContab\Rep_Aux_Contab.resx">
+      <DependentUpon>Rep_Aux_Contab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rep_BalanceGeneral.resx">
+      <DependentUpon>Rep_BalanceGeneral.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rep_Cuentas.resx">
+      <DependentUpon>Rep_Cuentas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rep_DctoContable.resx">
+      <DependentUpon>Rep_DctoContable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModContab\Rp_AuditoriaMovimiento.resx">
+      <DependentUpon>Rp_AuditoriaMovimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXC\Rp_CarteraGeneral.resx">
+      <DependentUpon>Rp_CarteraGeneral.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXC\Rp_ConsOblgXTercero.resx">
+      <DependentUpon>Rp_ConsOblgXTercero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXC\Rp_CXCConcepALL.resx">
+      <DependentUpon>Rp_CXCConcepALL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXC\Rp_CXCCtaLinea.resx">
+      <DependentUpon>Rp_CXCCtaLinea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXP\Rep_ObligCuentaLna.resx">
+      <DependentUpon>Rep_ObligCuentaLna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXP\Rp_MovimientoOblig.resx">
+      <DependentUpon>Rp_MovimientoOblig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXP\Rp_OrdenCompra.resx">
+      <DependentUpon>Rp_OrdenCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXP\StickerClt.resx">
+      <DependentUpon>StickerClt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModCXP\Stickercxp.resx">
+      <DependentUpon>Stickercxp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\REPORTE_FACTURA.rdlc" />
+    <EmbeddedResource Include="ModFact\Rep_FactOtrC.resx">
+      <DependentUpon>Rep_FactOtrC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Cotizacion.resx">
+      <DependentUpon>Rp_Cotizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Factura.resx">
+      <DependentUpon>Rp_Factura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Factura2.resx">
+      <DependentUpon>Rp_Factura2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Factura_org.resx">
+      <DependentUpon>Rp_Factura_org.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\rp_factura_ULS.rdlc" />
+    <EmbeddedResource Include="ModFact\Rp_NotasFE.resx">
+      <DependentUpon>Rp_NotasFE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Notas.resx">
+      <DependentUpon>Rp_Notas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModFact\Rp_Preliquidacion.resx">
+      <DependentUpon>Rp_Preliquidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Reportprueba.resx">
+      <DependentUpon>Reportprueba.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RptFileCab.resx">
+      <DependentUpon>RptFileCab.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="ModDocu\" />
+    <Folder Include="ModLogi\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,77 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.bak
+*.log
+
+# VS user-specific files
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET-specific
+_ReSharper*/
+*.sln.ide
+*.csproj.user
+*.vspscc
+*.vssscc
+*.Publish.xml
+App_Data/
+*.psess
+*.vsp
+*.vsix
+*.nupkg
+*.nuspec
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio
+.vs/
+Generated_Code/
+
+# Logs
+*.log
+*.tlog
+
+# Git
+*.orig
+*.rej
+*.swp
+*.swn
+*.swo
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+*.symbols.nupkg
+
+# Test Results
+TestResults/
+*.trx
+
+# Others
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Custom project folders (ajusta a tus rutas reales)
+GrupoCargo/bin/
+GrupoCargo/obj/
+ReportesCargo/bin/
+ReportesCargo/obj/
+
+# Node.js (si usas frontend con npm)
+node_modules/
+dist/
+.env

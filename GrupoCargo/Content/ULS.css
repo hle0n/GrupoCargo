@@ -1,0 +1,41 @@
+﻿/**************************************************************************************************
+ ULS.css  v. 1.0
+ Copyright (c) 2016 Iconoi Ltda
+Nombre: FAM
+Objetivo: Contener todos los estilos en cascada para la aplicación web particularmente para la empresa FAM
+Creación: Andres Silva (afsp) 9 Junio 2016
+Modificaciones:Andres Silva (afsp) 9 Junio 2016
+***************************************************************************************************/
+.navbar-custom 
+{
+    background-color:#00869E;
+}
+
+.navbar-inverse .navbar-nav > li > a 
+{
+    color:#fff;
+}
+
+.col-centered {
+    display:inline-block;
+    float:none;
+    /* reset the text-align */
+    text-align:left;
+    /* inline-block space fix */
+    margin-right:-4px;
+}
+
+.fixed-top {
+    position:fixed;
+    top:40px;
+    z-index:1030;
+}
+
+.encabezado {
+    padding:3px 0px 10px 10px;
+    font:10px Verdana, arial;
+    background-color: #00869E;
+    height: 30px !Important; 
+    border-radius: 5px; 
+    color: #FFFFFF;
+}

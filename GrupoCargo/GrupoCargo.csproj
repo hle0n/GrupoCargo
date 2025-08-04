@@ -1,0 +1,2846 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.props" Condition="Exists('..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.props')" />
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props" Condition="Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5E584C44-A839-4BBB-AB62-275DE70C6B96}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GrupoCargo</RootNamespace>
+    <AssemblyName>GrupoCargo</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <Use64BitIISExpress />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=20.1.0.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <HintPath>..\packages\AjaxControlToolkit.20.1.0\lib\net40\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="BoldReports.WebForms, Version=5.3460.12.0, Culture=neutral, PublicKeyToken=3d67ed1f87d44c89, processorArchitecture=MSIL">
+      <HintPath>..\packages\BoldReports.WebForms.5.3.12\lib\net46\BoldReports.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.76.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\ClosedXML.0.76.0\lib\net40-client\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.5.5631.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="EnvDTE, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\EnvDTE.dll</HintPath>
+    </Reference>
+    <Reference Include="EnvDTE80, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\EnvDTE80.dll</HintPath>
+    </Reference>
+    <Reference Include="Fam.DAL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FamWeb\FAM\Dev\FamWeb\Fam.DAL\bin\Debug\Fam.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="Fam.Entidades, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FamWeb\FAM\Dev\FamWeb\Fam.Entidades\bin\Debug\Fam.Entidades.dll</HintPath>
+    </Reference>
+    <Reference Include="Fam.Negocio, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FamWeb\FAM\Dev\FamWeb\Fam.Negocio\bin\Debug\Fam.Negocio.dll</HintPath>
+    </Reference>
+    <Reference Include="Fam.Transversales, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FamWeb\FAM\Dev\FamWeb\Fam.Transversales\bin\Debug\Fam.Transversales.dll</HintPath>
+    </Reference>
+    <Reference Include="Geolocation, Version=1.2.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Geolocation.1.2.1\lib\net451\Geolocation.dll</HintPath>
+    </Reference>
+    <Reference Include="GoogleApi, Version=5.4.8.0, Culture=neutral, PublicKeyToken=781851e053b06e74, processorArchitecture=MSIL">
+      <HintPath>..\packages\GoogleApi.5.4.8\lib\net462\GoogleApi.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.Shell32, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Interop.Shell32.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.Agent.Intercept, Version=2.0.6.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Agent.Intercept.2.0.6\lib\net45\Microsoft.AI.Agent.Intercept.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.DependencyCollector, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.2.0\lib\net45\Microsoft.AI.DependencyCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.PerfCounterCollector, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.2.0\lib\net45\Microsoft.AI.PerfCounterCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.ServerTelemetryChannel, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.2.0\lib\net45\Microsoft.AI.ServerTelemetryChannel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.Web, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Web.2.2.0\lib\net45\Microsoft.AI.Web.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.WindowsServer, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.2.2.0\lib\net45\Microsoft.AI.WindowsServer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AnalysisServices.AdomdClient, Version=13.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unofficial.Microsoft.AnalysisServices.AdomdClient.13.0.4001\lib\net40\Microsoft.AnalysisServices.AdomdClient.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AnalysisServices.Core, Version=13.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AnalysisServices.Tabular.13.0.2150.3\lib\Microsoft.AnalysisServices.Core.DLL</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AnalysisServices.Server.Core, Version=13.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AnalysisServices.Server.13.0.1601.5\lib\Microsoft.AnalysisServices.Server.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AnalysisServices.Tabular, Version=13.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AnalysisServices.Tabular.13.0.2150.3\lib\Microsoft.AnalysisServices.Tabular.DLL</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationInsights, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.2.2.0\lib\net45\Microsoft.ApplicationInsights.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Web.Optimization.WebForms, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.AspNet.Web.Optimization.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis, Version=4.8.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeAnalysis.Common.4.8.0-3.final\lib\netstandard2.0\Microsoft.CodeAnalysis.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Exchange.WebServices, Version=15.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.Exchange.WebServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.8.0.0\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=8.0.0.1, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.8.0.1\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Http, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Http.8.0.0\lib\net462\Microsoft.Extensions.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.8.0.0\lib\net462\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.8.0.0\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.8.0.0\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="microsoft.identitymodel, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.7.0.0\lib\net35\microsoft.identitymodel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Extensions, Version=2.0.0.0, Culture=neutral, PublicKeyToken=69c3241e6f0468ca, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Identity.Model.Extensions.2.0.1459.0\lib\Microsoft.IdentityModel.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Client.Policy, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.Office.Client.Policy.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Client.TranslationServices, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.Office.Client.TranslationServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\ULS_PORTAL2\ULS.Portal\ULSWEB\bin\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Outlook, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>C:\Program Files (x86)\Microsoft Visual Studio 14.0\Visual Studio Tools for Office\PIA\Office15\Microsoft.Office.Interop.Outlook.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.SharePoint.Tools, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.Office.SharePoint.Tools.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Online.SharePoint.Client.Tenant, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.Online.SharePoint.Client.Tenant.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\EnterpriseLibrary.Common.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Logging, Version=6.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\EnterpriseLibrary.Logging.6.0.1304.0\lib\NET45\Microsoft.Practices.EnterpriseLibrary.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ProjectServer.Client, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.ProjectServer.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1652.0\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.DocumentManagement, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.DocumentManagement.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Publishing, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Publishing.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Runtime, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Runtime.Windows, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Runtime.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Search, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Search.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Search.Applications, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Search.Applications.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.Taxonomy, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.Taxonomy.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.UserProfiles, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.UserProfiles.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SharePoint.Client.WorkflowServices, Version=16.1.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SharePointOnline.CSOM.16.1.5715.1200\lib\net45\Microsoft.SharePoint.Client.WorkflowServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Parametros">
+      <HintPath>..\Parametros\bin\Debug\Parametros.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="ReportesCargo">
+      <HintPath>..\ReportesCargo\bin\Debug\ReportesCargo.dll</HintPath>
+    </Reference>
+    <Reference Include="SPClientContext.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=62bd0e4cd0aad789, processorArchitecture=MSIL">
+      <HintPath>..\packages\SPClientContext.Core.1.0.0\lib\net45\SPClientContext.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Collections.Immutable.7.0.0\lib\net462\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.Design.Serialization, Version=4.4.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\NetStandardPort-System.ComponentModel.Design.Serialization.4.4.0-preview03\lib\netstandard2.0\System.ComponentModel.Design.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.8.0.0\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.8.0.0\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Metadata, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Reflection.Metadata.7.0.0\lib\net462\System.Reflection.Metadata.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Text.Encoding.CodePages, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.7.0.0\lib\net462\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.8.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=8.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.8.0.4\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Http, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\System.Web.Http.DLL</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Telerik.QuickStart, Version=1.0.2668.29472, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Telerik.QuickStart.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Data.Schema, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Telerik.Reporting.Data.Schema.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Reporting.JsonSerialization, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Telerik.Reporting.JsonSerialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Web.Design">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\Telerik.Web.Design.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.Device.Detection">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\Telerik.Web.Device.Detection.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.Spreadsheet">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Web.Spreadsheet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.UI">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\Telerik.Web.UI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Web.UI.Skins">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\Telerik.Web.UI.Skins.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.Core">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Documents.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.DrawingML, Version=2022.3.906.40, Culture=neutral, PublicKeyToken=5803cfa389c90ce7, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Telerik.Windows.Documents.DrawingML.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.Flow">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Documents.Flow.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.Spreadsheet">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Documents.Spreadsheet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Documents.Spreadsheet.FormatProviders.Xls.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.Windows.Zip">
+      <HintPath>..\lib\RCAJAX\2020.3.1021.45\AdditionalLibraries\Bin45\Telerik.Windows.Zip.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="WebGrease">
+      <HintPath>..\..\ULS_PORTAL2\ULS.Portal\ULSWEB\bin\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Reporting, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Adomd, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Adomd.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Cache.Database, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Cache.Database.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Cache.StackExchangeRedis, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Cache.StackExchangeRedis.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.OpenXmlRendering, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.OpenXmlRendering.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.OpenXmlRendering.2.7.2, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.OpenXmlRendering.2.7.2.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Service, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Service.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.HttpClient, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.HttpClient.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.ServiceStack, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=null">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.ServiceStack.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.Services.WebApi, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.Services.WebApi.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.WebServiceDataSource, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.WebServiceDataSource.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.Reporting.XpsRendering, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.Reporting.XpsRendering.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Html5.WebForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Html5.WebForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Mvc, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Mvc.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Silverlight, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Silverlight.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.WebForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.WebForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.WinForms, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.WinForms.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Wpf, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Wpf.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Telerik.ReportViewer.Wpf.Themes, Version=14.2.20.1021, Culture=neutral, PublicKeyToken=a9d7983dfcc261be">
+      <HintPath>C:\Program Files (x86)\Progress\Telerik Reporting R3 2020\bin\Telerik.ReportViewer.Wpf.Themes.dll</HintPath>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Adjuntos\AdjuntarArchivos.aspx" />
+    <Content Include="Adjuntos\CrearAgente.aspx" />
+    <Content Include="App_Data\RadCaptcha\0.wav" />
+    <Content Include="App_Data\RadCaptcha\1.wav" />
+    <Content Include="App_Data\RadCaptcha\2.wav" />
+    <Content Include="App_Data\RadCaptcha\3.wav" />
+    <Content Include="App_Data\RadCaptcha\4.wav" />
+    <Content Include="App_Data\RadCaptcha\5.wav" />
+    <Content Include="App_Data\RadCaptcha\6.wav" />
+    <Content Include="App_Data\RadCaptcha\7.wav" />
+    <Content Include="App_Data\RadCaptcha\8.wav" />
+    <Content Include="App_Data\RadCaptcha\9.wav" />
+    <Content Include="App_Data\RadCaptcha\A.wav" />
+    <Content Include="App_Data\RadCaptcha\B.wav" />
+    <Content Include="App_Data\RadCaptcha\C.wav" />
+    <Content Include="App_Data\RadCaptcha\D.wav" />
+    <Content Include="App_Data\RadCaptcha\E.wav" />
+    <Content Include="App_Data\RadCaptcha\F.wav" />
+    <Content Include="App_Data\RadCaptcha\G.wav" />
+    <Content Include="App_Data\RadCaptcha\H.wav" />
+    <Content Include="App_Data\RadCaptcha\I.wav" />
+    <Content Include="App_Data\RadCaptcha\J.wav" />
+    <Content Include="App_Data\RadCaptcha\K.wav" />
+    <Content Include="App_Data\RadCaptcha\L.wav" />
+    <Content Include="App_Data\RadCaptcha\M.wav" />
+    <Content Include="App_Data\RadCaptcha\N.wav" />
+    <Content Include="App_Data\RadCaptcha\O.wav" />
+    <Content Include="App_Data\RadCaptcha\P.wav" />
+    <Content Include="App_Data\RadCaptcha\Q.wav" />
+    <Content Include="App_Data\RadCaptcha\R.wav" />
+    <Content Include="App_Data\RadCaptcha\S.wav" />
+    <Content Include="App_Data\RadCaptcha\T.wav" />
+    <Content Include="App_Data\RadCaptcha\U.wav" />
+    <Content Include="App_Data\RadCaptcha\V.wav" />
+    <Content Include="App_Data\RadCaptcha\W.wav" />
+    <Content Include="App_Data\RadCaptcha\X.wav" />
+    <Content Include="App_Data\RadCaptcha\Y.wav" />
+    <Content Include="App_Data\RadCaptcha\Z.wav" />
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\Site.css" />
+    <Content Include="Content\Spreadsheet.css" />
+    <Content Include="Email\EnviarEmailGen.aspx" />
+    <Content Include="Estadisticas\frmEstadisticas.aspx" />
+    <Content Include="FE\FirmaDian.jar" />
+    <Content Include="FE\FocusQrPdf.jar" />
+    <Content Include="FE\focuswsdian.jar" />
+    <Content Include="FE\focusxmlv3.jar" />
+    <Content Include="FE\metodo libreria java.vb" />
+    <Content Include="FE\plantillas\Factura01.xml" />
+    <Content Include="FE\plantillas\Factura02 - exportacion.xml" />
+    <Content Include="FE\plantillas\Factura02.xml" />
+    <Content Include="FE\plantillas\factura_mod2.xml" />
+    <Content Include="FE\plantillas\Invoice__InvoiceTypeCode__contingencia_1dXf-c.xml" />
+    <Content Include="FE\plantillas\ncredito01.xml" />
+    <Content Include="FE\plantillas\ndebito01.xml" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="GeneralDatos\frmTerceros.aspx" />
+    <Content Include="GeneralDatos\frm_CentroCostos.aspx" />
+    <Content Include="GeneralDatos\frm_linea_maritima.aspx" />
+    <Content Include="GeneralDatos\HtmlPage1.html" />
+    <Content Include="General\frmDescargaPDF.aspx" />
+    <Content Include="General\frmDianDireccion.aspx" />
+    <Content Include="General\frmDianDirecciones.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Images\ball_redS.gif" />
+    <Content Include="Images\BANDERITA.png" />
+    <Content Include="Images\buscar2.png" />
+    <Content Include="Images\buscarAmari.png" />
+    <Content Include="Images\buscarfiltro.png" />
+    <Content Include="Images\carritocompra.png" />
+    <Content Include="Images\copo.gif" />
+    <Content Include="Images\copo2.gif" />
+    <Content Include="Images\copo3.gif" />
+    <Content Include="Images\CurvaAbajo.png" />
+    <Content Include="Images\curvaabajo2.jpeg" />
+    <Content Include="Images\DISK04.ICO" />
+    <Content Include="Images\DsExcel.png" />
+    <Content Include="Images\Dspdf.jpg" />
+    <Content Include="Images\Dsxml.jpg" />
+    <Content Include="Images\eliminar.jpeg" />
+    <Content Include="Images\ENVIACORREO.png" />
+    <Content Include="Images\felices_fiestas2.png" />
+    <Content Include="Images\felices_fiestas.jpg" />
+    <Content Include="Images\GOL-JPG.jpg" />
+    <Content Include="Images\GOL-WATER.png" />
+    <Content Include="Images\GOL-WATER11.png" />
+    <Content Include="Images\GOL-WATER3.png" />
+    <Content Include="Images\guardar.png" />
+    <Content Include="Images\ImgEmailP.jpg" />
+    <Content Include="Images\LogoECAS.jpg" />
+    <Content Include="Images\Logos\Logo_iso.png" />
+    <Content Include="Images\Logos\logo_overse.jpg" />
+    <Content Include="Images\Logos\Logo_uls.png" />
+    <Content Include="Images\Logos\Logo_basc2.jpg" />
+    <Content Include="Images\lupaazulclar.jpg" />
+    <Content Include="Images\mantenimiento.png" />
+    <Content Include="Images\mapa-azul.jpg" />
+    <Content Include="Images\mapaazul.jpg" />
+    <Content Include="Images\mapaazul2.png" />
+    <Content Include="Images\Marcaagua.jpg" />
+    <Content Include="Images\fondogol.jpg" />
+    <Content Include="Images\memobook.gif" />
+    <Content Include="Images\next7.png" />
+    <Content Include="Images\noel.gif" />
+    <Content Include="Images\quitar.png" />
+    <Content Include="Images\ubicacion.jpg" />
+    <Content Include="Images\ubicacion2.jpg" />
+    <Content Include="DefaultAct.aspx" />
+    <Content Include="ModActFijos\FrmRegisActivosFijos.aspx" />
+    <Content Include="ModAdmin\frmControlDinamico.aspx" />
+    <Content Include="ModAdmin\frmControlMenu.aspx" />
+    <Content Include="ModAdmin\frmRegistFacElectroDian.aspx" />
+    <Content Include="ModAdmin\frmTablasDinamicas.aspx" />
+    <Content Include="ModAdmin\frmTablasParametro.aspx" />
+    <Content Include="ModAdmin\frmUsuarios.aspx" />
+    <Content Include="ModBancos\frmElaboraCheque.aspx" />
+    <Content Include="ModBancos\frmProgramarPagos.aspx" />
+    <Content Include="ModBancos\frmRecibosCaja.aspx" />
+    <Content Include="ModBancos\frmTransferenciaGiro.aspx" />
+    <Content Include="ModBancos\frm_AnticipoEsquema.aspx" />
+    <Content Include="ModBancos\frm_AnulaDctos.aspx" />
+    <Content Include="ModBancos\frm_GiroAnticipos.aspx" />
+    <Content Include="ModBancos\frm_RecCAJA_Dinamic.aspx" />
+    <Content Include="ModBancos\frnEmiTransferencias.aspx" />
+    <Content Include="ModComercial\frmAgregarContactoVisitas.aspx" />
+    <Content Include="ModComercial\frmAgregarCuentaVisitas.aspx" />
+    <Content Include="ModComercial\frmAgregarVisita.aspx" />
+    <Content Include="ModComercial\frmCotizador.aspx" />
+    <Content Include="ModComercial\frmcrm.aspx" />
+    <Content Include="ModComercial\frmEditarCuentaVisitas.aspx" />
+    <Content Include="ModComercial\frmMovil.aspx" />
+    <Content Include="ModComercial\frmTrm.aspx" />
+    <Content Include="ModComercial\frmVisitas.aspx" />
+    <Content Include="ModContab\FrmActivarConcepto.aspx" />
+    <Content Include="ModContab\FrmAgrupaCuenConcept.aspx" />
+    <Content Include="ModContab\FrmAuditoriaMovimiento.aspx" />
+    <Content Include="ModContab\FrmCuentasNiif.aspx" />
+    <Content Include="ModContab\FrmCuenta.aspx" />
+    <Content Include="ModContab\frmDocumentoContableCierre.aspx" />
+    <Content Include="ModContab\FrmHojaDiferidos.aspx" />
+    <Content Include="ModContab\frmMovContable.aspx" />
+    <Content Include="ModBancos\frm_InterCompany.aspx" />
+    <Content Include="ModContab\frm_BloqueaDesblPeriodo.aspx" />
+    <Content Include="ModContab\frm_InicializaPeriodo.aspx" />
+    <Content Include="ModContab\frm_ReimputarPeriodo.aspx" />
+    <Content Include="ModContab\frm_TrasladoSaldos.aspx" />
+    <Content Include="ModCXC\frmConsultaCarteraCXC.aspx" />
+    <Content Include="ModCXC\frmGestionCobro.aspx" />
+    <Content Include="ModCXC\frmhojaoblig.aspx" />
+    <Content Include="ModCXC\frmHojaVidaCliente.aspx" />
+    <Content Include="ModCXP\frmAprobarFact_Proveedor.aspx" />
+    <Content Include="ModCXP\frmBandejaConsultaFactProveedor.aspx" />
+    <Content Include="ModCXP\frmCausacionGasInfo.aspx" />
+    <Content Include="ModCXP\frmCausacionGasto.aspx" />
+    <Content Include="ModCXP\frmConsultaCarteraCXP.aspx" />
+    <Content Include="ModCXP\frmConsultaFactProveedor.aspx" />
+    <Content Include="ModCXP\frmFormasPagos.aspx" />
+    <Content Include="ModCXP\frmhojaobligcxp.aspx" />
+    <Content Include="ModCXP\frmhojaobligprov.aspx" />
+    <Content Include="ModCXP\frmOrdenCompra.aspx" />
+    <Content Include="ModCXP\frmRecFactProveedor.aspx" />
+    <Content Include="ModCXP\frmRevisar_FactProveedores.aspx" />
+    <Content Include="ModCXP\frm_orden_no_pago.aspx" />
+    <Content Include="ModDocu\Descarga.aspx" />
+    <Content Include="ModDocu\FILE_FWD.aspx" />
+    <Content Include="ModDocu\FILE_NEW.aspx" />
+    <Content Include="ModDocu\frmActualizaDiasLibres.aspx" />
+    <Content Include="ModDocu\frmActualMasivaActividad.aspx" />
+    <Content Include="ModDocu\frmBL.aspx" />
+    <Content Include="ModDocu\FrmCargaInicial.aspx" />
+    <Content Include="ModDocu\frmDatosAdicionalesFL.aspx" />
+    <Content Include="ModDocu\frmDIAN660.aspx" />
+    <Content Include="ModDocu\FrmDrivePoderCli.aspx" />
+    <Content Include="ModDocu\FrmDrive.aspx" />
+    <Content Include="ModDocu\frmEditarOperYAnexarDocs.aspx" />
+    <Content Include="ModDocu\frmFEN.aspx" />
+    <Content Include="ModDocu\frmBLnfoAct.aspx" />
+    <Content Include="ModDocu\frmFileInfoActMasiv.aspx" />
+    <Content Include="ModDocu\frmFileInfoAct.aspx" />
+    <Content Include="ModDocu\frmFILEKeyLog.aspx" />
+    <Content Include="ModDocu\frmFILE.aspx" />
+    <Content Include="ModDocu\frmFILEINFO.aspx" />
+    <Content Include="ModDocu\frmFILE_.aspx" />
+    <Content Include="ModDocu\frmGeneraXML.aspx" />
+    <Content Include="ModDocu\frmGuiaAerea.aspx" />
+    <Content Include="ModDocu\frmPrintDIAN660.aspx" />
+    <Content Include="ModDocu\frmRecalada.aspx" />
+    <Content Include="ModDocu\frmRecaladaAerea.aspx" />
+    <Content Include="ModDocu\frm_CargaExcelTarifa.aspx" />
+    <Content Include="ModDocu\PrintDIAN660_2.aspx" />
+    <Content Include="ModFact\AprobarLiberacion.aspx" />
+    <Content Include="ModFact\AceptaFactura.aspx" />
+    <Content Include="ModFact\frmAdjuntar.aspx" />
+    <Content Include="ModFact\frmCarga_Tarifas_dinam.aspx" />
+    <Content Include="ModFact\FrmCosultaFE.aspx" />
+    <Content Include="ModFact\frmFactFletes.aspx" />
+    <Content Include="ModFact\frmFctOtrosConceptos.aspx" />
+    <Content Include="ModFact\frmInfoExogena.aspx" />
+    <Content Include="ModFact\frmLiquidarFact.aspx" />
+    <Content Include="ModFact\frmNotasCRDB.aspx" />
+    <Content Include="ModFact\frm_ClonarCotizacion.aspx" />
+    <Content Include="ModFact\frm_Cotizador.aspx" />
+    <Content Include="ModFact\frm_NotacrdbTotalFact.aspx" />
+    <Content Include="ModFact\frm_Preliquidacion.aspx" />
+    <Content Include="ModLogi\frmCargaDetFileExcel.aspx" />
+    <Content Include="ModLogi\frmCargaBlDesdeExcel.aspx" />
+    <Content Include="ModLogi\frmCargaExcel_KN.aspx" />
+    <Content Include="ModLogi\frmCargaFacturados.aspx" />
+    <Content Include="ModLogi\frmCargaTarifas.aspx" />
+    <Content Include="ModLogi\frmCntrOperaciones.aspx" />
+    <Content Include="ModLogi\frmConsultaCntrs.aspx" />
+    <Content Include="ModLogi\frmDemorasEstima.aspx" />
+    <Content Include="ModLogi\frmBLCntrInfoAct.aspx" />
+    <Content Include="ModLogi\frmCargaContenedor.aspx" />
+    <Content Include="ModLogi\frmCargaExcel.aspx" />
+    <Content Include="ModLogi\frmContratoComodato.aspx" />
+    <Content Include="ModLogi\frmDemoras.aspx" />
+    <Content Include="ModLogi\frmDetarifa.aspx" />
+    <Content Include="ModLogi\frmHojaVidaContenedor.aspx" />
+    <Content Include="ModLogi\frmMoviCntr.aspx" />
+    <Content Include="ModLogi\frmRepLiqViaje.aspx" />
+    <Content Include="ModLogi\frm_actuaizarTarifa.aspx" />
+    <Content Include="ModParametros\frmBuque.aspx" />
+    <Content Include="ModPrice\frmImportarAereo.aspx" />
+    <Content Include="ModPrice\frmImportarMaritimo.aspx" />
+    <Content Include="ModPrice\frmImportarTerrestre.aspx" />
+    <Content Include="ApplicationInsights.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ModPrice\frm_ProveedorAduanero.aspx" />
+    <Content Include="ModPrice\frm_ProveedorTerrestre.aspx" />
+    <Content Include="packages.config" />
+    <Content Include="Reportes\frmListReportes.aspx" />
+    <Content Include="Reportes\ModBancos\frm_ReportBancos.aspx" />
+    <Content Include="Reportes\ModComercial\frm_RepTracking.aspx" />
+    <Content Include="Reportes\ModContab\frmBandejaBalPer.aspx" />
+    <Content Include="Reportes\ModContab\frm_ReportContab.aspx" />
+    <Content Include="Reportes\ModCXC\frm_RepCXCPendientes.aspx" />
+    <Content Include="Reportes\ModCXC\frm_RepCXC_ConsultaObl.aspx" />
+    <Content Include="Reportes\ModCXC\frm_RepCXC_CuentaLNA.aspx" />
+    <Content Include="Reportes\ModCXC\frm_Reportes_CXC.aspx" />
+    <Content Include="Reportes\ModCXP\frm_RepCXP_File.aspx" />
+    <Content Include="Reportes\ModDocu\frm_RepFile.aspx" />
+    <Content Include="Reportes\ModDocu\frm_Rep_BL.aspx" />
+    <Content Include="Reportes\ModFact\frm_RepFacturacion.aspx" />
+    <Content Include="Reportes\ModFact\frm_RepPreliquida.aspx" />
+    <Content Include="Reportes\ModLogi\frm_RepComodato.aspx" />
+    <Content Include="Reportes\ReportGen.aspx" />
+    <Content Include="Scripts\bootstrap.bundle.js" />
+    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.esm.js" />
+    <Content Include="Scripts\bootstrap.esm.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Site.Master" />
+    <Content Include="SimpleSite.Master" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="ModDocu\docfile\AdobeARM.log" />
+    <Content Include="ModDocu\docfile\AdobeARM_NotLocked.log" />
+    <Content Include="ModDocu\docfile\ArmUI.ini" />
+    <Content Include="ModDocu\docfile\ASPNETSetup_00000.log" />
+    <Content Include="Documentos\Excel\ProgramarPagos.xlsm" />
+    <Content Include="Documentos\Excel\ProgramarPagos.xlsx" />
+    <Content Include="SiteMaxWidth.Master" />
+    <Content Include="App_Data\RadSpell\de-DE.tdf" />
+    <Content Include="App_Data\RadSpell\en-US.tdf" />
+    <Content Include="App_Data\RadSpell\fr-FR.tdf" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="UserControl\General.ascx" />
+    <Content Include="UserControl\GeneralGrid.ascx" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap4.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap5.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bulma.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.bulma.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.dataTables.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.dataTables.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.foundation.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.foundation.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.jqueryui.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.semanticui.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\css\autoFill.semanticui.min.css" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap4.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap5.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bulma.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.bulma.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.dataTables.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.dataTables.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.foundation.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.foundation.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.jqueryui.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.semanticui.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\autoFill.semanticui.min.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\dataTables.autoFill.js" />
+    <Content Include="vendor\DataTables\AutoFill-2.5.2\js\dataTables.autoFill.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap4.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap5.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bulma.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.bulma.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.dataTables.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.dataTables.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.foundation.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.foundation.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.jqueryui.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.semanticui.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\buttons.semanticui.min.css" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap4.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap5.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bulma.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.bulma.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.colVis.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.colVis.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.dataTables.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.dataTables.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.foundation.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.foundation.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.html5.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.html5.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.jqueryui.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.print.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.print.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.semanticui.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\buttons.semanticui.min.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\dataTables.buttons.js" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\js\dataTables.buttons.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap4.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap5.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bulma.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.bulma.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.dataTables.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.dataTables.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.foundation.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.foundation.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.jqueryui.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.semanticui.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\css\colReorder.semanticui.min.css" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap4.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap5.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bulma.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.bulma.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.dataTables.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.dataTables.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.foundation.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.foundation.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.jqueryui.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.semanticui.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\colReorder.semanticui.min.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\dataTables.colReorder.js" />
+    <Content Include="vendor\DataTables\ColReorder-1.6.1\js\dataTables.colReorder.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap4.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap5.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bulma.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.bulma.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.dataTables.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.dataTables.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.foundation.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.foundation.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.jqueryui.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.semanticui.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\dataTables.semanticui.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\jquery.dataTables.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\css\jquery.dataTables.min.css" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\images\sort_asc.png" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\images\sort_asc_disabled.png" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\images\sort_both.png" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\images\sort_desc.png" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\images\sort_desc_disabled.png" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap4.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap5.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bulma.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.bulma.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.dataTables.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.dataTables.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.foundation.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.foundation.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.jqueryui.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.semanticui.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\dataTables.semanticui.min.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\jquery.dataTables.js" />
+    <Content Include="vendor\DataTables\DataTables-1.13.2\js\jquery.dataTables.min.js" />
+    <Content Include="vendor\DataTables\datatables.css" />
+    <Content Include="vendor\DataTables\datatables.js" />
+    <Content Include="vendor\DataTables\datatables.min.css" />
+    <Content Include="vendor\DataTables\datatables.min.js" />
+    <Content Include="vendor\DataTables\DateTime-1.3.0\css\dataTables.dateTime.css" />
+    <Content Include="vendor\DataTables\DateTime-1.3.0\css\dataTables.dateTime.min.css" />
+    <Content Include="vendor\DataTables\DateTime-1.3.0\js\dataTables.dateTime.js" />
+    <Content Include="vendor\DataTables\DateTime-1.3.0\js\dataTables.dateTime.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap4.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap5.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bulma.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.bulma.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.dataTables.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.dataTables.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.foundation.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.foundation.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.jqueryui.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.semanticui.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\editor.semanticui.min.css" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\ajax-loader-small.gif" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\ajax-loader.gif" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\calender.png" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\close.png" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\shadow_left.png" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\images\shadow_right.png" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\dataTables.editor.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\dataTables.editor.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap4.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap5.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bulma.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bulma.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.dataTables.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.dataTables.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.foundation.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.foundation.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.jqueryui.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.semanticui.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.semanticui.min.js" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\Readme.txt" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap4.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap5.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bulma.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.bulma.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.dataTables.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.dataTables.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.foundation.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.foundation.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.jqueryui.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.semanticui.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\css\fixedColumns.semanticui.min.css" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\dataTables.fixedColumns.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\dataTables.fixedColumns.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap4.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap5.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bulma.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.bulma.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.dataTables.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.dataTables.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.foundation.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.foundation.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.jqueryui.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.semanticui.js" />
+    <Content Include="vendor\DataTables\FixedColumns-4.2.1\js\fixedColumns.semanticui.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap4.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap5.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bulma.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.bulma.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.dataTables.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.dataTables.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.foundation.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.foundation.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.jqueryui.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.semanticui.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\css\fixedHeader.semanticui.min.css" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\dataTables.fixedHeader.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\dataTables.fixedHeader.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap4.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap5.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bulma.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.bulma.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.dataTables.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.dataTables.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.foundation.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.foundation.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.jqueryui.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.semanticui.js" />
+    <Content Include="vendor\DataTables\FixedHeader-3.3.1\js\fixedHeader.semanticui.min.js" />
+    <Content Include="vendor\DataTables\JSZip-2.5.0\jszip.js" />
+    <Content Include="vendor\DataTables\JSZip-2.5.0\jszip.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap4.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap5.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bulma.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.bulma.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.dataTables.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.dataTables.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.foundation.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.foundation.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.jqueryui.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.semanticui.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\css\keyTable.semanticui.min.css" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\dataTables.keyTable.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\dataTables.keyTable.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap4.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap5.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bulma.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.bulma.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.dataTables.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.dataTables.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.foundation.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.foundation.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.jqueryui.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.semanticui.js" />
+    <Content Include="vendor\DataTables\KeyTable-2.8.0\js\keyTable.semanticui.min.js" />
+    <Content Include="vendor\DataTables\pdfmake-0.1.36\pdfmake.js" />
+    <Content Include="vendor\DataTables\pdfmake-0.1.36\pdfmake.min.js" />
+    <Content Include="vendor\DataTables\pdfmake-0.1.36\vfs_fonts.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap4.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap5.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bulma.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.bulma.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.dataTables.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.dataTables.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.foundation.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.foundation.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.jqueryui.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.semanticui.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\css\responsive.semanticui.min.css" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\dataTables.responsive.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\dataTables.responsive.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap4.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap5.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bulma.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.bulma.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.dataTables.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.dataTables.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.foundation.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.foundation.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.jqueryui.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.semanticui.js" />
+    <Content Include="vendor\DataTables\Responsive-2.4.0\js\responsive.semanticui.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap4.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap5.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bulma.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.bulma.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.dataTables.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.dataTables.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.foundation.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.foundation.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.jqueryui.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.semanticui.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\css\rowGroup.semanticui.min.css" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\dataTables.rowGroup.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\dataTables.rowGroup.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap4.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap5.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bulma.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.bulma.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.dataTables.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.dataTables.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.foundation.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.foundation.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.jqueryui.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.semanticui.js" />
+    <Content Include="vendor\DataTables\RowGroup-1.3.0\js\rowGroup.semanticui.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap4.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap5.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bulma.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.bulma.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.dataTables.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.dataTables.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.foundation.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.foundation.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.jqueryui.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.semanticui.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\css\rowReorder.semanticui.min.css" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\dataTables.rowReorder.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\dataTables.rowReorder.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap4.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap5.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bulma.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.bulma.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.dataTables.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.dataTables.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.foundation.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.foundation.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.jqueryui.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.semanticui.js" />
+    <Content Include="vendor\DataTables\RowReorder-1.3.2\js\rowReorder.semanticui.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap4.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap5.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bulma.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.bulma.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.dataTables.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.dataTables.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.foundation.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.foundation.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.jqueryui.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.semanticui.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\css\scroller.semanticui.min.css" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\dataTables.scroller.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\dataTables.scroller.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap4.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap5.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bulma.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.bulma.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.dataTables.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.dataTables.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.foundation.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.foundation.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.jqueryui.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.semanticui.js" />
+    <Content Include="vendor\DataTables\Scroller-2.0.7\js\scroller.semanticui.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap4.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap5.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bulma.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.bulma.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.dataTables.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.dataTables.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.foundation.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.foundation.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.jqueryui.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.semanticui.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\css\searchBuilder.semanticui.min.css" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\dataTables.searchBuilder.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\dataTables.searchBuilder.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap4.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap5.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bulma.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.bulma.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.dataTables.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.dataTables.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.foundation.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.foundation.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.jqueryui.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.semanticui.js" />
+    <Content Include="vendor\DataTables\SearchBuilder-1.4.0\js\searchBuilder.semanticui.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap4.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap5.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bulma.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.bulma.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.dataTables.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.dataTables.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.foundation.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.foundation.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.jqueryui.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.semanticui.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\css\searchPanes.semanticui.min.css" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\dataTables.searchPanes.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\dataTables.searchPanes.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap4.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap5.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bulma.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.bulma.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.dataTables.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.dataTables.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.foundation.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.foundation.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.jqueryui.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.semanticui.js" />
+    <Content Include="vendor\DataTables\SearchPanes-2.1.1\js\searchPanes.semanticui.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap4.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap5.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bulma.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.bulma.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.dataTables.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.dataTables.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.foundation.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.foundation.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.jqueryui.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.semanticui.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\css\select.semanticui.min.css" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\dataTables.select.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\dataTables.select.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap4.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap5.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bulma.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.bulma.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.dataTables.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.dataTables.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.foundation.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.foundation.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.jqueryui.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.semanticui.js" />
+    <Content Include="vendor\DataTables\Select-1.6.0\js\select.semanticui.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap4.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap4.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap5.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bootstrap5.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bulma.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.bulma.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.dataTables.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.dataTables.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.foundation.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.foundation.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.jqueryui.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.jqueryui.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.semanticui.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\css\stateRestore.semanticui.min.css" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\dataTables.stateRestore.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\dataTables.stateRestore.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap4.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap4.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap5.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bootstrap5.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bulma.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.bulma.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.dataTables.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.dataTables.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.foundation.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.foundation.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.jqueryui.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.jqueryui.min.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.semanticui.js" />
+    <Content Include="vendor\DataTables\StateRestore-1.2.1\js\stateRestore.semanticui.min.js" />
+    <Content Include="WSConsultaDatos\ConsultaDatos.asmx" />
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="FE\Certificados\certificado1.p12" />
+    <Content Include="FE\Certificados\politicadefirmav2.pdf" />
+    <Content Include="FE\metodo libreria java.tex" />
+    <Content Include="FE\PAUTAS EN LA INTERFACE FACTURA ELECTRONICA.pdf" />
+    <Content Include="FE\plantillas\Invoice__invoiceLine__2XcurrencyUnit__2dXf-x_export_2monedas.xxml" />
+    <None Include="Properties\PublishProfiles\publica.pubxml" />
+    <Content Include="Reportes\ModFact\Ds_AereoTipado.xsc">
+      <DependentUpon>Ds_AereoTipado.xsd</DependentUpon>
+    </Content>
+    <None Include="Reportes\ModFact\Ds_AereoTipado.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Ds_AereoTipado1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Reportes\ModFact\Ds_AereoTipado.xss">
+      <DependentUpon>Ds_AereoTipado.xsd</DependentUpon>
+    </Content>
+    <Content Include="Scripts\bootstrap.min.js.map" />
+    <Content Include="Scripts\bootstrap.js.map" />
+    <Content Include="Scripts\bootstrap.esm.min.js.map" />
+    <Content Include="Scripts\bootstrap.esm.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.js.map" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\common.scss" />
+    <Content Include="vendor\DataTables\Buttons-2.3.4\css\mixins.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\bubble.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\datatable.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\envelope.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\fields.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\inline.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\lightbox.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\main.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\mixins.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\processing.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\css\scss\upload.scss" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\dataTables.editor.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\dataTables.editor.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap4.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap4.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap5.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bootstrap5.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bulma.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.bulma.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.dataTables.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.dataTables.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.foundation.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.foundation.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.jqueryui.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.jqueryui.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.semanticui.min.mjs" />
+    <Content Include="vendor\DataTables\Editor-2.0.10\js\editor.semanticui.mjs" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Default.aspx" />
+    <Content Include="Images\Adjuntar.jpg" />
+    <Content Include="Images\Adjunto.png" />
+    <Content Include="Images\boton-imprimir_318-77516.jpg" />
+    <Content Include="Images\buscar.png" />
+    <Content Include="Images\cabecera.png" />
+    <Content Include="Images\calendario.png" />
+    <Content Include="Images\caneca.png" />
+    <Content Include="Images\Cargando.gif" />
+    <Content Include="Images\Cargando2.gif" />
+    <Content Include="Images\completar.png" />
+    <Content Include="Images\contraseña.png" />
+    <Content Include="Images\copiarcarga.png" />
+    <Content Include="Images\copiarregistro.png" />
+    <Content Include="Images\Editar.png" />
+    <Content Include="Images\Excel_xls.jpg" />
+    <Content Include="Images\fondoulsnet.jpg" />
+    <Content Include="Images\imagenlogin.jpg" />
+    <Content Include="Images\ImgEmail.jpg" />
+    <Content Include="Images\IniciarSesionPredeterminado.png" />
+    <Content Include="Images\login2.png" />
+    <Content Include="Images\logingrupofam.png" />
+    <Content Include="Images\Logos\logo-fam.jpg" />
+    <Content Include="Images\mantenimiento %281%29.jpg" />
+    <Content Include="Images\mantenimiento.jpg" />
+    <Content Include="Images\paswor.png" />
+    <Content Include="Images\paworcorreo.png" />
+    <Content Include="Images\plus.png" />
+    <Content Include="Images\plusSilk.png" />
+    <Content Include="Images\prinreport.png" />
+    <Content Include="Images\prueba de radicado Fenosa.png" />
+    <Content Include="Images\rutaeco2.jpg" />
+    <Content Include="Images\Signoexclama.jpg" />
+    <Content Include="Images\Sin título.png" />
+    <Content Include="Images\ULS01TrackingSept28.jpg" />
+    <Content Include="Iniciar.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Adjuntos\AdjuntarArchivos.aspx.cs">
+      <DependentUpon>AdjuntarArchivos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Adjuntos\AdjuntarArchivos.aspx.designer.cs">
+      <DependentUpon>AdjuntarArchivos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Adjuntos\CrearAgente.aspx.cs">
+      <DependentUpon>CrearAgente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Adjuntos\CrearAgente.aspx.designer.cs">
+      <DependentUpon>CrearAgente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadEditor.Dialogs.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadEditor.Dialogs.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadEditor.Main.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadEditor.Main.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadEditor.Main.es-ES.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadEditor.Main.es-ES.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadEditor.Modules.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadEditor.Modules.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadEditor.Tools.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadEditor.Tools.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadGrid.Main.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadGrid.Main.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\RadGrid.Main.es.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RadGrid.Main.es.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Components\Models\EditModel.cs" />
+    <Compile Include="Estadisticas\frmEstadisticas.aspx.cs">
+      <DependentUpon>frmEstadisticas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Estadisticas\frmEstadisticas.aspx.designer.cs">
+      <DependentUpon>frmEstadisticas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralDao\ConsultaZIPCODE.cs" />
+    <Compile Include="GeneralDatos\frm_CentroCostos.aspx.cs">
+      <DependentUpon>frm_CentroCostos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralDatos\frm_CentroCostos.aspx.designer.cs">
+      <DependentUpon>frm_CentroCostos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralDatos\frm_linea_maritima.aspx.cs">
+      <DependentUpon>frm_linea_maritima.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralDatos\frm_linea_maritima.aspx.designer.cs">
+      <DependentUpon>frm_linea_maritima.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralEntid\AGENTE_ADUANA.cs" />
+    <Compile Include="GeneralEntid\ARCHIVOS_FILE.cs" />
+    <Compile Include="GeneralEntid\Cuenta.cs" />
+    <Compile Include="GeneralEntid\FILEFECH.cs" />
+    <Compile Include="GeneralEntid\CAUGTCAB.cs" />
+    <Compile Include="GeneralEntid\CAUGTDET.cs" />
+    <Compile Include="GeneralEntid\CAUGTDET_KEY.cs" />
+    <Compile Include="GeneralEntid\CboCiudad.cs" />
+    <Compile Include="GeneralEntid\CboContacto.cs" />
+    <Compile Include="GeneralEntid\CboCuenta.cs" />
+    <Compile Include="GeneralEntid\CboItem.cs" />
+    <Compile Include="GeneralEntid\CboPlanAccion.cs" />
+    <Compile Include="GeneralEntid\CboPuerto.cs" />
+    <Compile Include="GeneralEntid\ComercialCRM.cs" />
+    <Compile Include="GeneralEntid\Contacto.cs" />
+    <Compile Include="GeneralEntid\ContactoDTO.cs" />
+    <Compile Include="GeneralEntid\ContactoId.cs" />
+    <Compile Include="GeneralEntid\ContactoVisita.cs" />
+    <Compile Include="GeneralEntid\Cuenta2.cs" />
+    <Compile Include="GeneralEntid\CuentaDTO.cs" />
+    <Compile Include="GeneralEntid\CuentaId.cs" />
+    <Compile Include="GeneralEntid\DATOS_AUXILIARES_FEN.cs" />
+    <Compile Include="GeneralEntid\DOCUMENT.cs" />
+    <Compile Include="GeneralEntid\ESQUEMAS.cs" />
+    <Compile Include="GeneralEntid\Evento.cs" />
+    <Compile Include="GeneralEntid\FACT_PROVEE.cs" />
+    <Compile Include="GeneralEntid\FILECAB.cs" />
+    <Compile Include="GeneralEntid\FileDet_Nit.cs" />
+    <Compile Include="GeneralEntid\ITEM_CAB.cs" />
+    <Compile Include="GeneralEntid\LINEAMAR.cs" />
+    <Compile Include="GeneralEntid\OperCntr.cs" />
+    <Compile Include="GeneralEntid\OTROS_DATOS_FEN.cs" />
+    <Compile Include="GeneralEntid\PAGOS.cs" />
+    <Compile Include="GeneralEntid\Pais.cs" />
+    <Compile Include="GeneralEntid\PlanAccion.cs" />
+    <Compile Include="GeneralEntid\RECALADA.cs" />
+    <Compile Include="GeneralEntid\RESPONSAB.cs" />
+    <Compile Include="GeneralEntid\TABCCOST.cs" />
+    <Compile Include="GeneralEntid\TASA.cs" />
+    <Compile Include="GeneralEntid\Tercero.cs" />
+    <Compile Include="GeneralEntid\VALIDA_ACTIVIDADES.cs" />
+    <Compile Include="GeneralEntid\VisitaDTO.cs" />
+    <Compile Include="GeneralEntid\Visitas.cs" />
+    <Compile Include="General\Buscar_ZipCode.cs" />
+    <Compile Include="General\ConsultaDatosAPIController.cs" />
+    <Compile Include="General\WebApiConfig.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Images\Controllers\ReportsController.cs" />
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Email\EnviarEmailGen.aspx.cs">
+      <DependentUpon>EnviarEmailGen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Email\EnviarEmailGen.aspx.designer.cs">
+      <DependentUpon>EnviarEmailGen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Email\NGEmail.cs" />
+    <Compile Include="GeneralDao\BaseDAO.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralDao\GeneralDAO.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralDao\GeneraXMLBlHijos.cs" />
+    <Compile Include="GeneralDatos\frmTerceros.aspx.cs">
+      <DependentUpon>frmTerceros.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralDatos\frmTerceros.aspx.designer.cs">
+      <DependentUpon>frmTerceros.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralEntid\BaseDTO.cs" />
+    <Compile Include="GeneralEntid\CboposbakAjaxSettingDTO.cs" />
+    <Compile Include="GeneralEntid\CiudadDTO.cs" />
+    <Compile Include="GeneralEntid\ComboDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\EmpresaDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\EspecificacionObjetoDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\LlaveDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\Opcion.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\TablaAdminstrableDTO.cs" />
+    <Compile Include="GeneralEntid\EnumGen.cs" />
+    <Compile Include="GeneralEntid\FilemailDTO.cs" />
+    <Compile Include="GeneralEntid\FormulaDTO.cs" />
+    <Compile Include="GeneralEntid\GeneralDTO.cs" />
+    <Compile Include="GeneralEntid\GridDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\Persona.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\PersonaUsuario.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\Rol.cs" />
+    <Compile Include="GeneralEntid\LogRegisTranDTO.cs" />
+    <Compile Include="GeneralEntid\Rol2DTO.cs" />
+    <Compile Include="GeneralEntid\RolDTO.cs" />
+    <Compile Include="GeneralEntid\ListaReportesDTO.cs" />
+    <Compile Include="GeneralEntid\RolOpcionDTO.cs" />
+    <Compile Include="GeneralEntid\UsuarioDTO.cs" />
+    <Compile Include="GeneralEntid\EntidadAdmin\UsuarioRolDTO.cs" />
+    <Compile Include="General\frmDescargaPDF.aspx.cs">
+      <DependentUpon>frmDescargaPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="General\frmDescargaPDF.aspx.designer.cs">
+      <DependentUpon>frmDescargaPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="General\frmDianDireccion.aspx.cs">
+      <DependentUpon>frmDianDireccion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="General\frmDianDireccion.aspx.designer.cs">
+      <DependentUpon>frmDianDireccion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="General\frmDianDirecciones.aspx.cs">
+      <DependentUpon>frmDianDirecciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="General\frmDianDirecciones.aspx.designer.cs">
+      <DependentUpon>frmDianDirecciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="General\Report_Credenciales.cs" />
+    <Compile Include="Iniciar.aspx.cs">
+      <DependentUpon>Iniciar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Iniciar.aspx.designer.cs">
+      <DependentUpon>Iniciar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DefaultAct.aspx.cs">
+      <DependentUpon>DefaultAct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DefaultAct.aspx.designer.cs">
+      <DependentUpon>DefaultAct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModActFijos\FrmRegisActivosFijos.aspx.cs">
+      <DependentUpon>FrmRegisActivosFijos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModActFijos\FrmRegisActivosFijos.aspx.designer.cs">
+      <DependentUpon>FrmRegisActivosFijos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmControlDinamico.aspx.cs">
+      <DependentUpon>frmControlDinamico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmControlDinamico.aspx.designer.cs">
+      <DependentUpon>frmControlDinamico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmControlMenu.aspx.cs">
+      <DependentUpon>frmControlMenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmControlMenu.aspx.designer.cs">
+      <DependentUpon>frmControlMenu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmRegistFacElectroDian.aspx.cs">
+      <DependentUpon>frmRegistFacElectroDian.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmRegistFacElectroDian.aspx.designer.cs">
+      <DependentUpon>frmRegistFacElectroDian.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmTablasDinamicas.aspx.cs">
+      <DependentUpon>frmTablasDinamicas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmTablasDinamicas.aspx.designer.cs">
+      <DependentUpon>frmTablasDinamicas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmTablasParametro.aspx.cs">
+      <DependentUpon>frmTablasParametro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmTablasParametro.aspx.designer.cs">
+      <DependentUpon>frmTablasParametro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModAdmin\frmUsuarios.aspx.cs">
+      <DependentUpon>frmUsuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModAdmin\frmUsuarios.aspx.designer.cs">
+      <DependentUpon>frmUsuarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frmElaboraCheque.aspx.cs">
+      <DependentUpon>frmElaboraCheque.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frmElaboraCheque.aspx.designer.cs">
+      <DependentUpon>frmElaboraCheque.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frmProgramarPagos.aspx.cs">
+      <DependentUpon>frmProgramarPagos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frmProgramarPagos.aspx.designer.cs">
+      <DependentUpon>frmProgramarPagos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frmRecibosCaja.aspx.cs">
+      <DependentUpon>frmRecibosCaja.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frmRecibosCaja.aspx.designer.cs">
+      <DependentUpon>frmRecibosCaja.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frmTransferenciaGiro.aspx.cs">
+      <DependentUpon>frmTransferenciaGiro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frmTransferenciaGiro.aspx.designer.cs">
+      <DependentUpon>frmTransferenciaGiro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frm_AnticipoEsquema.aspx.cs">
+      <DependentUpon>frm_AnticipoEsquema.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frm_AnticipoEsquema.aspx.designer.cs">
+      <DependentUpon>frm_AnticipoEsquema.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frm_AnulaDctos.aspx.cs">
+      <DependentUpon>frm_AnulaDctos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frm_AnulaDctos.aspx.designer.cs">
+      <DependentUpon>frm_AnulaDctos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frm_GiroAnticipos.aspx.cs">
+      <DependentUpon>frm_GiroAnticipos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frm_GiroAnticipos.aspx.designer.cs">
+      <DependentUpon>frm_GiroAnticipos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frm_RecCAJA_Dinamic.aspx.cs">
+      <DependentUpon>frm_RecCAJA_Dinamic.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frm_RecCAJA_Dinamic.aspx.designer.cs">
+      <DependentUpon>frm_RecCAJA_Dinamic.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frnEmiTransferencias.aspx.cs">
+      <DependentUpon>frnEmiTransferencias.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frnEmiTransferencias.aspx.designer.cs">
+      <DependentUpon>frnEmiTransferencias.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarContactoVisitas.aspx.cs">
+      <DependentUpon>frmAgregarContactoVisitas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarContactoVisitas.aspx.designer.cs">
+      <DependentUpon>frmAgregarContactoVisitas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarCuentaVisitas.aspx.cs">
+      <DependentUpon>frmAgregarCuentaVisitas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarCuentaVisitas.aspx.designer.cs">
+      <DependentUpon>frmAgregarCuentaVisitas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarVisita.aspx.cs">
+      <DependentUpon>frmAgregarVisita.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmAgregarVisita.aspx.designer.cs">
+      <DependentUpon>frmAgregarVisita.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmCotizador.aspx.cs">
+      <DependentUpon>frmCotizador.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmCotizador.aspx.designer.cs">
+      <DependentUpon>frmCotizador.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmcrm.aspx.cs">
+      <DependentUpon>frmcrm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmcrm.aspx.designer.cs">
+      <DependentUpon>frmcrm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmEditarCuentaVisitas.aspx.cs">
+      <DependentUpon>frmEditarCuentaVisitas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmEditarCuentaVisitas.aspx.designer.cs">
+      <DependentUpon>frmEditarCuentaVisitas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmMovil.aspx.cs">
+      <DependentUpon>frmMovil.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmMovil.aspx.designer.cs">
+      <DependentUpon>frmMovil.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmTrm.aspx.cs">
+      <DependentUpon>frmTrm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmTrm.aspx.designer.cs">
+      <DependentUpon>frmTrm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModComercial\frmVisitas.aspx.cs">
+      <DependentUpon>frmVisitas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModComercial\frmVisitas.aspx.designer.cs">
+      <DependentUpon>frmVisitas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmActivarConcepto.aspx.cs">
+      <DependentUpon>FrmActivarConcepto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmActivarConcepto.aspx.designer.cs">
+      <DependentUpon>FrmActivarConcepto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmAgrupaCuenConcept.aspx.cs">
+      <DependentUpon>FrmAgrupaCuenConcept.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmAgrupaCuenConcept.aspx.designer.cs">
+      <DependentUpon>FrmAgrupaCuenConcept.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmAuditoriaMovimiento.aspx.cs">
+      <DependentUpon>FrmAuditoriaMovimiento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmAuditoriaMovimiento.aspx.designer.cs">
+      <DependentUpon>FrmAuditoriaMovimiento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmCuentasNiif.aspx.cs">
+      <DependentUpon>FrmCuentasNiif.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmCuentasNiif.aspx.designer.cs">
+      <DependentUpon>FrmCuentasNiif.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmCuenta.aspx.cs">
+      <DependentUpon>FrmCuenta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmCuenta.aspx.designer.cs">
+      <DependentUpon>FrmCuenta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frmDocumentoContableCierre.aspx.cs">
+      <DependentUpon>frmDocumentoContableCierre.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frmDocumentoContableCierre.aspx.designer.cs">
+      <DependentUpon>frmDocumentoContableCierre.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\FrmHojaDiferidos.aspx.cs">
+      <DependentUpon>FrmHojaDiferidos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\FrmHojaDiferidos.aspx.designer.cs">
+      <DependentUpon>FrmHojaDiferidos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frmMovContable.aspx.cs">
+      <DependentUpon>frmMovContable.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frmMovContable.aspx.designer.cs">
+      <DependentUpon>frmMovContable.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModBancos\frm_InterCompany.aspx.cs">
+      <DependentUpon>frm_InterCompany.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModBancos\frm_InterCompany.aspx.designer.cs">
+      <DependentUpon>frm_InterCompany.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frm_BloqueaDesblPeriodo.aspx.cs">
+      <DependentUpon>frm_BloqueaDesblPeriodo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frm_BloqueaDesblPeriodo.aspx.designer.cs">
+      <DependentUpon>frm_BloqueaDesblPeriodo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frm_InicializaPeriodo.aspx.cs">
+      <DependentUpon>frm_InicializaPeriodo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frm_InicializaPeriodo.aspx.designer.cs">
+      <DependentUpon>frm_InicializaPeriodo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frm_ReimputarPeriodo.aspx.cs">
+      <DependentUpon>frm_ReimputarPeriodo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frm_ReimputarPeriodo.aspx.designer.cs">
+      <DependentUpon>frm_ReimputarPeriodo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModContab\frm_TrasladoSaldos.aspx.cs">
+      <DependentUpon>frm_TrasladoSaldos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModContab\frm_TrasladoSaldos.aspx.designer.cs">
+      <DependentUpon>frm_TrasladoSaldos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\frmConsultaCarteraCXC.aspx.cs">
+      <DependentUpon>frmConsultaCarteraCXC.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXC\frmConsultaCarteraCXC.aspx.designer.cs">
+      <DependentUpon>frmConsultaCarteraCXC.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\frmGestionCobro.aspx.cs">
+      <DependentUpon>frmGestionCobro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXC\frmGestionCobro.aspx.designer.cs">
+      <DependentUpon>frmGestionCobro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\frmhojaoblig.aspx.cs">
+      <DependentUpon>frmhojaoblig.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXC\frmhojaoblig.aspx.designer.cs">
+      <DependentUpon>frmhojaoblig.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXC\frmHojaVidaCliente.aspx.cs">
+      <DependentUpon>frmHojaVidaCliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXC\frmHojaVidaCliente.aspx.designer.cs">
+      <DependentUpon>frmHojaVidaCliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmAprobarFact_Proveedor.aspx.cs">
+      <DependentUpon>frmAprobarFact_Proveedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmAprobarFact_Proveedor.aspx.designer.cs">
+      <DependentUpon>frmAprobarFact_Proveedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmBandejaConsultaFactProveedor.aspx.cs">
+      <DependentUpon>frmBandejaConsultaFactProveedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmBandejaConsultaFactProveedor.aspx.designer.cs">
+      <DependentUpon>frmBandejaConsultaFactProveedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmCausacionGasInfo.aspx.cs">
+      <DependentUpon>frmCausacionGasInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmCausacionGasInfo.aspx.designer.cs">
+      <DependentUpon>frmCausacionGasInfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmCausacionGasto.aspx.cs">
+      <DependentUpon>frmCausacionGasto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmCausacionGasto.aspx.designer.cs">
+      <DependentUpon>frmCausacionGasto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmConsultaCarteraCXP.aspx.cs">
+      <DependentUpon>frmConsultaCarteraCXP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmConsultaCarteraCXP.aspx.designer.cs">
+      <DependentUpon>frmConsultaCarteraCXP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmConsultaFactProveedor.aspx.cs">
+      <DependentUpon>frmConsultaFactProveedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmConsultaFactProveedor.aspx.designer.cs">
+      <DependentUpon>frmConsultaFactProveedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmFormasPagos.aspx.cs">
+      <DependentUpon>frmFormasPagos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmFormasPagos.aspx.designer.cs">
+      <DependentUpon>frmFormasPagos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmhojaobligcxp.aspx.cs">
+      <DependentUpon>frmhojaobligcxp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmhojaobligcxp.aspx.designer.cs">
+      <DependentUpon>frmhojaobligcxp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmhojaobligprov.aspx.cs">
+      <DependentUpon>frmhojaobligprov.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmhojaobligprov.aspx.designer.cs">
+      <DependentUpon>frmhojaobligprov.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmOrdenCompra.aspx.cs">
+      <DependentUpon>frmOrdenCompra.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmOrdenCompra.aspx.designer.cs">
+      <DependentUpon>frmOrdenCompra.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmRecFactProveedor.aspx.cs">
+      <DependentUpon>frmRecFactProveedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmRecFactProveedor.aspx.designer.cs">
+      <DependentUpon>frmRecFactProveedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frmRevisar_FactProveedores.aspx.cs">
+      <DependentUpon>frmRevisar_FactProveedores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frmRevisar_FactProveedores.aspx.designer.cs">
+      <DependentUpon>frmRevisar_FactProveedores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModCXP\frm_orden_no_pago.aspx.cs">
+      <DependentUpon>frm_orden_no_pago.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModCXP\frm_orden_no_pago.aspx.designer.cs">
+      <DependentUpon>frm_orden_no_pago.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\Descarga.aspx.cs">
+      <DependentUpon>Descarga.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\Descarga.aspx.designer.cs">
+      <DependentUpon>Descarga.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\FILE_FWD.aspx.cs">
+      <DependentUpon>FILE_FWD.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\FILE_FWD.aspx.designer.cs">
+      <DependentUpon>FILE_FWD.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\FILE_NEW.aspx.cs">
+      <DependentUpon>FILE_NEW.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\FILE_NEW.aspx.designer.cs">
+      <DependentUpon>FILE_NEW.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmActualizaDiasLibres.aspx.cs">
+      <DependentUpon>frmActualizaDiasLibres.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmActualizaDiasLibres.aspx.designer.cs">
+      <DependentUpon>frmActualizaDiasLibres.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmActualMasivaActividad.aspx.cs">
+      <DependentUpon>frmActualMasivaActividad.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmActualMasivaActividad.aspx.designer.cs">
+      <DependentUpon>frmActualMasivaActividad.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmBL.aspx.cs">
+      <DependentUpon>frmBL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmBL.aspx.designer.cs">
+      <DependentUpon>frmBL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\FrmCargaInicial.aspx.cs">
+      <DependentUpon>FrmCargaInicial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\FrmCargaInicial.aspx.designer.cs">
+      <DependentUpon>FrmCargaInicial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmDatosAdicionalesFL.aspx.cs">
+      <DependentUpon>frmDatosAdicionalesFL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmDatosAdicionalesFL.aspx.designer.cs">
+      <DependentUpon>frmDatosAdicionalesFL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmDIAN660.aspx.cs">
+      <DependentUpon>frmDIAN660.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmDIAN660.aspx.designer.cs">
+      <DependentUpon>frmDIAN660.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\FrmDrivePoderCli.aspx.cs">
+      <DependentUpon>FrmDrivePoderCli.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\FrmDrivePoderCli.aspx.designer.cs">
+      <DependentUpon>FrmDrivePoderCli.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\FrmDrive.aspx.cs">
+      <DependentUpon>FrmDrive.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\FrmDrive.aspx.designer.cs">
+      <DependentUpon>FrmDrive.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmEditarOperYAnexarDocs.aspx.cs">
+      <DependentUpon>frmEditarOperYAnexarDocs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmEditarOperYAnexarDocs.aspx.designer.cs">
+      <DependentUpon>frmEditarOperYAnexarDocs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFEN.aspx.cs">
+      <DependentUpon>frmFEN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFEN.aspx.designer.cs">
+      <DependentUpon>frmFEN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmBLnfoAct.aspx.cs">
+      <DependentUpon>frmBLnfoAct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmBLnfoAct.aspx.designer.cs">
+      <DependentUpon>frmBLnfoAct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFileInfoActMasiv.aspx.cs">
+      <DependentUpon>frmFileInfoActMasiv.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFileInfoActMasiv.aspx.designer.cs">
+      <DependentUpon>frmFileInfoActMasiv.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFileInfoAct.aspx.cs">
+      <DependentUpon>frmFileInfoAct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFileInfoAct.aspx.designer.cs">
+      <DependentUpon>frmFileInfoAct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFILEKeyLog.aspx.cs">
+      <DependentUpon>frmFILEKeyLog.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFILEKeyLog.aspx.designer.cs">
+      <DependentUpon>frmFILEKeyLog.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFILE.aspx.cs">
+      <DependentUpon>frmFILE.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFILE.aspx.designer.cs">
+      <DependentUpon>frmFILE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFILEINFO.aspx.cs">
+      <DependentUpon>frmFILEINFO.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFILEINFO.aspx.designer.cs">
+      <DependentUpon>frmFILEINFO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmFILE_.aspx.cs">
+      <DependentUpon>frmFILE_.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmFILE_.aspx.designer.cs">
+      <DependentUpon>frmFILE_.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmGeneraXML.aspx.cs">
+      <DependentUpon>frmGeneraXML.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmGeneraXML.aspx.designer.cs">
+      <DependentUpon>frmGeneraXML.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmGuiaAerea.aspx.cs">
+      <DependentUpon>frmGuiaAerea.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmGuiaAerea.aspx.designer.cs">
+      <DependentUpon>frmGuiaAerea.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmPrintDIAN660.aspx.cs">
+      <DependentUpon>frmPrintDIAN660.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmPrintDIAN660.aspx.designer.cs">
+      <DependentUpon>frmPrintDIAN660.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmRecalada.aspx.cs">
+      <DependentUpon>frmRecalada.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmRecalada.aspx.designer.cs">
+      <DependentUpon>frmRecalada.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frmRecaladaAerea.aspx.cs">
+      <DependentUpon>frmRecaladaAerea.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frmRecaladaAerea.aspx.designer.cs">
+      <DependentUpon>frmRecaladaAerea.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\frm_CargaExcelTarifa.aspx.cs">
+      <DependentUpon>frm_CargaExcelTarifa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\frm_CargaExcelTarifa.aspx.designer.cs">
+      <DependentUpon>frm_CargaExcelTarifa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModDocu\PrintDIAN660_2.aspx.cs">
+      <DependentUpon>PrintDIAN660_2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModDocu\PrintDIAN660_2.aspx.designer.cs">
+      <DependentUpon>PrintDIAN660_2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\AprobarLiberacion.aspx.cs">
+      <DependentUpon>AprobarLiberacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\AprobarLiberacion.aspx.designer.cs">
+      <DependentUpon>AprobarLiberacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\AceptaFactura.aspx.cs">
+      <DependentUpon>AceptaFactura.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\AceptaFactura.aspx.designer.cs">
+      <DependentUpon>AceptaFactura.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmAdjuntar.aspx.cs">
+      <DependentUpon>frmAdjuntar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmAdjuntar.aspx.designer.cs">
+      <DependentUpon>frmAdjuntar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmCarga_Tarifas_dinam.aspx.cs">
+      <DependentUpon>frmCarga_Tarifas_dinam.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmCarga_Tarifas_dinam.aspx.designer.cs">
+      <DependentUpon>frmCarga_Tarifas_dinam.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\FrmCosultaFE.aspx.cs">
+      <DependentUpon>FrmCosultaFE.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\FrmCosultaFE.aspx.designer.cs">
+      <DependentUpon>FrmCosultaFE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmFactFletes.aspx.cs">
+      <DependentUpon>frmFactFletes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmFactFletes.aspx.designer.cs">
+      <DependentUpon>frmFactFletes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmFctOtrosConceptos.aspx.cs">
+      <DependentUpon>frmFctOtrosConceptos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmFctOtrosConceptos.aspx.designer.cs">
+      <DependentUpon>frmFctOtrosConceptos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmInfoExogena.aspx.cs">
+      <DependentUpon>frmInfoExogena.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmInfoExogena.aspx.designer.cs">
+      <DependentUpon>frmInfoExogena.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmLiquidarFact.aspx.cs">
+      <DependentUpon>frmLiquidarFact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmLiquidarFact.aspx.designer.cs">
+      <DependentUpon>frmLiquidarFact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frmNotasCRDB.aspx.cs">
+      <DependentUpon>frmNotasCRDB.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frmNotasCRDB.aspx.designer.cs">
+      <DependentUpon>frmNotasCRDB.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frm_ClonarCotizacion.aspx.cs">
+      <DependentUpon>frm_ClonarCotizacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frm_ClonarCotizacion.aspx.designer.cs">
+      <DependentUpon>frm_ClonarCotizacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frm_Cotizador.aspx.cs">
+      <DependentUpon>frm_Cotizador.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frm_Cotizador.aspx.designer.cs">
+      <DependentUpon>frm_Cotizador.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frm_NotacrdbTotalFact.aspx.cs">
+      <DependentUpon>frm_NotacrdbTotalFact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frm_NotacrdbTotalFact.aspx.designer.cs">
+      <DependentUpon>frm_NotacrdbTotalFact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModFact\frm_Preliquidacion.aspx.cs">
+      <DependentUpon>frm_Preliquidacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModFact\frm_Preliquidacion.aspx.designer.cs">
+      <DependentUpon>frm_Preliquidacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaDetFileExcel.aspx.cs">
+      <DependentUpon>frmCargaDetFileExcel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaDetFileExcel.aspx.designer.cs">
+      <DependentUpon>frmCargaDetFileExcel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaBlDesdeExcel.aspx.cs">
+      <DependentUpon>frmCargaBlDesdeExcel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaBlDesdeExcel.aspx.designer.cs">
+      <DependentUpon>frmCargaBlDesdeExcel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaExcel_KN.aspx.cs">
+      <DependentUpon>frmCargaExcel_KN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaExcel_KN.aspx.designer.cs">
+      <DependentUpon>frmCargaExcel_KN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaFacturados.aspx.cs">
+      <DependentUpon>frmCargaFacturados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaFacturados.aspx.designer.cs">
+      <DependentUpon>frmCargaFacturados.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaTarifas.aspx.cs">
+      <DependentUpon>frmCargaTarifas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaTarifas.aspx.designer.cs">
+      <DependentUpon>frmCargaTarifas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCntrOperaciones.aspx.cs">
+      <DependentUpon>frmCntrOperaciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCntrOperaciones.aspx.designer.cs">
+      <DependentUpon>frmCntrOperaciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmConsultaCntrs.aspx.cs">
+      <DependentUpon>frmConsultaCntrs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmConsultaCntrs.aspx.designer.cs">
+      <DependentUpon>frmConsultaCntrs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmDemorasEstima.aspx.cs">
+      <DependentUpon>frmDemorasEstima.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmDemorasEstima.aspx.designer.cs">
+      <DependentUpon>frmDemorasEstima.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmBLCntrInfoAct.aspx.cs">
+      <DependentUpon>frmBLCntrInfoAct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmBLCntrInfoAct.aspx.designer.cs">
+      <DependentUpon>frmBLCntrInfoAct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaContenedor.aspx.cs">
+      <DependentUpon>frmCargaContenedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaContenedor.aspx.designer.cs">
+      <DependentUpon>frmCargaContenedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaExcel.aspx.cs">
+      <DependentUpon>frmCargaExcel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmCargaExcel.aspx.designer.cs">
+      <DependentUpon>frmCargaExcel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmContratoComodato.aspx.cs">
+      <DependentUpon>frmContratoComodato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmContratoComodato.aspx.designer.cs">
+      <DependentUpon>frmContratoComodato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmDemoras.aspx.cs">
+      <DependentUpon>frmDemoras.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmDemoras.aspx.designer.cs">
+      <DependentUpon>frmDemoras.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmDetarifa.aspx.cs">
+      <DependentUpon>frmDetarifa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmDetarifa.aspx.designer.cs">
+      <DependentUpon>frmDetarifa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmHojaVidaContenedor.aspx.cs">
+      <DependentUpon>frmHojaVidaContenedor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmHojaVidaContenedor.aspx.designer.cs">
+      <DependentUpon>frmHojaVidaContenedor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmMoviCntr.aspx.cs">
+      <DependentUpon>frmMoviCntr.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmMoviCntr.aspx.designer.cs">
+      <DependentUpon>frmMoviCntr.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frmRepLiqViaje.aspx.cs">
+      <DependentUpon>frmRepLiqViaje.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frmRepLiqViaje.aspx.designer.cs">
+      <DependentUpon>frmRepLiqViaje.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModLogi\frm_actuaizarTarifa.aspx.cs">
+      <DependentUpon>frm_actuaizarTarifa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModLogi\frm_actuaizarTarifa.aspx.designer.cs">
+      <DependentUpon>frm_actuaizarTarifa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModParametros\frmBuque.aspx.cs">
+      <DependentUpon>frmBuque.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModParametros\frmBuque.aspx.designer.cs">
+      <DependentUpon>frmBuque.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarAereo.aspx.cs">
+      <DependentUpon>frmImportarAereo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarAereo.aspx.designer.cs">
+      <DependentUpon>frmImportarAereo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarMaritimo.aspx.cs">
+      <DependentUpon>frmImportarMaritimo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarMaritimo.aspx.designer.cs">
+      <DependentUpon>frmImportarMaritimo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarTerrestre.aspx.cs">
+      <DependentUpon>frmImportarTerrestre.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModPrice\frmImportarTerrestre.aspx.designer.cs">
+      <DependentUpon>frmImportarTerrestre.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModPrice\frm_ProveedorAduanero.aspx.cs">
+      <DependentUpon>frm_ProveedorAduanero.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModPrice\frm_ProveedorAduanero.aspx.designer.cs">
+      <DependentUpon>frm_ProveedorAduanero.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ModPrice\frm_ProveedorTerrestre.aspx.cs">
+      <DependentUpon>frm_ProveedorTerrestre.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModPrice\frm_ProveedorTerrestre.aspx.designer.cs">
+      <DependentUpon>frm_ProveedorTerrestre.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reportes\frmListReportes.aspx.cs">
+      <DependentUpon>frmListReportes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\frmListReportes.aspx.designer.cs">
+      <DependentUpon>frmListReportes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModBancos\frm_ReportBancos.aspx.cs">
+      <DependentUpon>frm_ReportBancos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModBancos\frm_ReportBancos.aspx.designer.cs">
+      <DependentUpon>frm_ReportBancos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModComercial\frm_RepTracking.aspx.cs">
+      <DependentUpon>frm_RepTracking.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModComercial\frm_RepTracking.aspx.designer.cs">
+      <DependentUpon>frm_RepTracking.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModContab\frmBandejaBalPer.aspx.cs">
+      <DependentUpon>frmBandejaBalPer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModContab\frmBandejaBalPer.aspx.designer.cs">
+      <DependentUpon>frmBandejaBalPer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModContab\frm_ReportContab.aspx.cs">
+      <DependentUpon>frm_ReportContab.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModContab\frm_ReportContab.aspx.designer.cs">
+      <DependentUpon>frm_ReportContab.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXCPendientes.aspx.cs">
+      <DependentUpon>frm_RepCXCPendientes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXCPendientes.aspx.designer.cs">
+      <DependentUpon>frm_RepCXCPendientes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXC_ConsultaObl.aspx.cs">
+      <DependentUpon>frm_RepCXC_ConsultaObl.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXC_ConsultaObl.aspx.designer.cs">
+      <DependentUpon>frm_RepCXC_ConsultaObl.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXC_CuentaLNA.aspx.cs">
+      <DependentUpon>frm_RepCXC_CuentaLNA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_RepCXC_CuentaLNA.aspx.designer.cs">
+      <DependentUpon>frm_RepCXC_CuentaLNA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_Reportes_CXC.aspx.cs">
+      <DependentUpon>frm_Reportes_CXC.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModCXC\frm_Reportes_CXC.aspx.designer.cs">
+      <DependentUpon>frm_Reportes_CXC.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModCXP\frm_RepCXP_File.aspx.cs">
+      <DependentUpon>frm_RepCXP_File.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModCXP\frm_RepCXP_File.aspx.designer.cs">
+      <DependentUpon>frm_RepCXP_File.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\frm_RepFile.aspx.cs">
+      <DependentUpon>frm_RepFile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\frm_RepFile.aspx.designer.cs">
+      <DependentUpon>frm_RepFile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\frm_Rep_BL.aspx.cs">
+      <DependentUpon>frm_Rep_BL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\frm_Rep_BL.aspx.designer.cs">
+      <DependentUpon>frm_Rep_BL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\Rep_cotizacionFCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\Rep_cotizacionFCL.Designer.cs">
+      <DependentUpon>Rep_cotizacionFCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\Rp_Cotiza_FCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModDocu\Rp_Cotiza_FCL.Designer.cs">
+      <DependentUpon>Rp_Cotiza_FCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Ds_AereoTipado1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ds_AereoTipado.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\frm_RepFacturacion.aspx.cs">
+      <DependentUpon>frm_RepFacturacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModFact\frm_RepFacturacion.aspx.designer.cs">
+      <DependentUpon>frm_RepFacturacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\frm_RepPreliquida.aspx.cs">
+      <DependentUpon>frm_RepPreliquida.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModFact\frm_RepPreliquida.aspx.designer.cs">
+      <DependentUpon>frm_RepPreliquida.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rep_CotizaAE.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rep_CotizaAE.Designer.cs">
+      <DependentUpon>Rep_CotizaAE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rep_CotizaFCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rep_CotizaFCL.Designer.cs">
+      <DependentUpon>Rep_CotizaFCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rp_CotizaLCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModFact\Rp_CotizaLCL.Designer.cs">
+      <DependentUpon>Rp_CotizaLCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ModLogi\frm_RepComodato.aspx.cs">
+      <DependentUpon>frm_RepComodato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ModLogi\frm_RepComodato.aspx.designer.cs">
+      <DependentUpon>frm_RepComodato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\ReportGen.aspx.cs">
+      <DependentUpon>ReportGen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportes\ReportGen.aspx.designer.cs">
+      <DependentUpon>ReportGen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SimpleSite.Master.cs">
+      <DependentUpon>SimpleSite.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SimpleSite.Master.designer.cs">
+      <DependentUpon>SimpleSite.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="SiteMaxWidth.Master.cs">
+      <DependentUpon>SiteMaxWidth.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteMaxWidth.Master.designer.cs">
+      <DependentUpon>SiteMaxWidth.Master</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="UserControl\General.ascx.cs">
+      <DependentUpon>General.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControl\General.ascx.designer.cs">
+      <DependentUpon>General.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\GeneralGrid.ascx.cs">
+      <DependentUpon>GeneralGrid.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControl\GeneralGrid.ascx.designer.cs">
+      <DependentUpon>GeneralGrid.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WSConsultaDatos\ConsultaDatos.asmx.cs">
+      <DependentUpon>ConsultaDatos.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_GlobalResources\RadGrid.Main.es.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadGrid.Main.es.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="App_GlobalResources\RadGrid.Main.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadGrid.Main.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="App_GlobalResources\RadEditor.Dialogs.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadEditor.Dialogs.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="App_GlobalResources\RadEditor.Main.es-ES.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadEditor.Main.es-ES.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="App_GlobalResources\RadEditor.Main.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadEditor.Main.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="App_GlobalResources\RadEditor.Modules.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadEditor.Modules.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="App_GlobalResources\RadEditor.Tools.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>RadEditor.Tools.designer.cs</LastGenOutput>
+    </Content>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Reportes\ModFact\Rep_CotizaAE.resx">
+      <DependentUpon>Rep_CotizaAE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ModFact\Rep_CotizaFCL.resx">
+      <DependentUpon>Rep_CotizaFCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ModFact\Rp_CotizacionGol.rdlc" />
+    <EmbeddedResource Include="Reportes\ModFact\Rp_CotizaLCL.resx">
+      <DependentUpon>Rp_CotizaLCL.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Analyzer Include="..\packages\Microsoft.CodeAnalysis.Analyzers.3.3.4\analyzers\dotnet\cs\Microsoft.CodeAnalysis.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.CodeAnalysis.Analyzers.3.3.4\analyzers\dotnet\cs\Microsoft.CodeAnalysis.CSharp.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetFramework.Analyzers.3.3.2\analyzers\dotnet\cs\Microsoft.NetFramework.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetFramework.Analyzers.3.3.2\analyzers\dotnet\cs\Microsoft.NetFramework.CSharp.Analyzers.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="DATOSLCH\ArchivosFile\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>64342</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:64342/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.targets'))" />
+  </Target>
+  <Import Project="..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.targets" Condition="Exists('..\packages\Microsoft.NetFramework.Analyzers.3.3.2\build\Microsoft.NetFramework.Analyzers.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
